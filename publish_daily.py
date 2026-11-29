@@ -4,7 +4,7 @@
 De workflow draait elk uur in een venster (zie feed-autopost.yml). Elke run beslist
 zelf of hij NU post, zodat de posttijd per dag verschilt (niet elke dag hetzelfde moment).
 Zo werkt het:
-  - Dagdoel: 2 posts/dag t/m BOOST_END (tijdelijke opschroef), daarna 1/dag.
+  - Dagdoel: 2 posts/dag (vast, Floris 29-11-2026).
   - Al genoeg geplaatst vandaag? Dan niets doen.
   - Minstens MIN_GAP minuten tussen twee posts op dezelfde dag.
   - Anders kans-op-posten = (nog nodig) / (resterende uurslots), dus de post valt op een
@@ -151,7 +151,7 @@ def main():
             die(f"FORCE_N={force} niet in FEED.json.")
     else:
         today = now.date().isoformat()
-        doel = 2 if now.date() <= BOOST_END else 1
+        doel = 2  # vast 2 posts/dag (Floris 29-11-2026); was 2 t/m BOOST_END, daarna 1
         vandaag = [g for g in gedaan if g["at"][:10] == today]
         if len(vandaag) >= doel:
             print(f"Dagdoel {doel} al gehaald vandaag ({len(vandaag)}). Niets doen."); return
