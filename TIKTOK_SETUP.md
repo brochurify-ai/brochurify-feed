@@ -21,11 +21,33 @@ Op **developers.tiktok.com** → Manage apps → Connect an app:
 - Redirect URI: een simpele (bv. `https://brochurify.ai/tiktok/callback`) voor de eenmalige OAuth.
 
 ## 3. Eenmalig autoriseren → refresh-token
-Log één keer in als @brochurify en keur de scopes goed; wissel de `code` in voor tokens
-(`https://open.tiktokapis.com/v2/oauth/token/`, grant_type=authorization_code). Je krijgt een
-**refresh_token** (≈365 dagen geldig). Die ene waarde heb ik nodig — het script ververst zelf
-elke run de kortlevende access-token. (Ik kan de curl-commando's hiervoor klaarzetten zodra de
-client key/secret er zijn.)
+
+Dit doe je één keer. Resultaat: één **refresh_token** (~365 dagen geldig). Het script ververst
+daarmee elke run zelf de kortlevende access-token, dus dit hoeft daarna niet meer.
+
+**Vooraf:** de **redirect-URI** in je TikTok-app (Login Kit → Redirect URI) moet EXACT
+`https://brochurify.ai/tiktok/callback` zijn — zelfde waarde staat boven in `tiktok_oauth.py`.
+Wijk je ervan af, pas dan `REDIRECT` in dat script aan, anders faalt stap b.
+
+**a. Maak de inlog-URL** (vul je client key in):
+
+```bash
+python tiktok_oauth.py url --key <CLIENT_KEY>
+```
+
+**b. Open de geprinte URL**, ingelogd als **@brochurify**, en keur de scopes goed. TikTok
+stuurt je daarna naar `https://brochurify.ai/tiktok/callback?code=....&state=brochurify`. Die
+pagina bestaat niet (geeft een 404) — dat geeft niet. **Kopieer alleen de `code`-waarde** uit de
+adresbalk (alles tussen `code=` en de `&`).
+
+**c. Wissel de code in voor tokens** (binnen een paar minuten doen; een code vervalt snel):
+
+```bash
+python tiktok_oauth.py token --key <CLIENT_KEY> --secret <CLIENT_SECRET> --code <CODE>
+```
+
+Dat print de **REFRESH_TOKEN**. Die ene waarde heb je nodig in stap 4. (Krijg je een fout over
+de code, doe stap a+b opnieuw voor een verse code.)
 
 ## 4. Drie GitHub-secrets (repo brochurify-ai/brochurify-feed)
 Settings → Secrets and variables → Actions → New repository secret:
