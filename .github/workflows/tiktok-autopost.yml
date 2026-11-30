@@ -1,0 +1,47 @@
+name: TikTok autopost
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Alleen proefdraaien (niets echt posten)"
+        type: boolean
+        default: false
+  schedule:
+    # Elk uur 9-20 UTC (10-21 NL). Het script plaatst zelf max 2/dag met min 150 min ertussen.
+    # Doet niets zolang de TikTok-secrets niet zijn gezet (zie TIKTOK_SETUP.md).
+    - cron: "0 9-20 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tiktok-autopost
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pynacl
+      - name: Plaats volgende reel op TikTok
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_SECRETS_PAT: ${{ secrets.TIKTOK_SECRETS_PAT }}
+          DRY_RUN: ${{ (github.event.inputs.dry_run == 'true') && '1' || '' }}
+        run: python tiktok_publish.py
+      - name: Commit state
+        run: |
+          if [ -n "$(git status --porcelain tiktok_geplaatst.json)" ]; then
+            git config user.name "brochurify-bot"
+            git config user.email "bot@brochurify.ai"
+            git add tiktok_geplaatst.json
+            git commit -m "TikTok: reel geplaatst"
+            git push
+          fi
