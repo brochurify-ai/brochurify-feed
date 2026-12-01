@@ -4,9 +4,11 @@ on:
   # De poster draait ELK UUR in een venster; publish_daily.py beslist zelf of hij dat uur
   # post, zodat de posttijd per dag VERSCHILT (niet elke dag hetzelfde moment). Het dagdoel
   # (2/dag tijdens de opschroef t/m 8-12, daarna 1/dag) zit in publish_daily.py, niet hier.
-  # 9-20 UTC = 10:00-21:00 Amsterdam (winter).
+  # 11,41 elk half uur, 7-20 UTC = 08:00-21:00 Amsterdam. GitHub slaat on-the-hour en
+  # drukke momenten vaak over; vaker + scheef minuutgetal = grotere kans dat de cron echt vuurt.
+  # publish_daily.py haalt vanaf 18:00 het dagdoel desnoods in een run in.
   schedule:
-    - cron: "0 9-20 * * *"
+    - cron: "11,41 7-20 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
