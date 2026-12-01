@@ -29,6 +29,7 @@ TZ = ZoneInfo("Europe/Amsterdam")
 BOOST_END = datetime(2026, 12, 8).date()  # t/m deze dag 2 posts/dag, daarna 1/dag
 MIN_GAP = 150            # minuten minimaal tussen twee posts op dezelfde dag
 WINDOW_EIND_UUR = 21     # laatste uur (Amsterdam) waarop nog gepost mag worden
+INHAAL_UUR = 18          # vanaf dit uur (Amsterdam) het dagdoel desnoods in EEN run volmaken
 
 def die(m, code=1):
     print(m, file=sys.stderr); sys.exit(code)
@@ -145,36 +146,46 @@ def main():
         return
 
     force = os.environ.get("FORCE_N")
+    teplaatsen = []
     if force:
         item = next((q for q in feed if str(q["n"]) == str(force)), None)
         if not item:
             die(f"FORCE_N={force} niet in FEED.json.")
+        teplaatsen = [item]
     else:
         today = now.date().isoformat()
-        doel = 2  # vast 2 posts/dag (Floris 29-11-2026); was 2 t/m BOOST_END, daarna 1
+        doel = 2  # vast 2 posts/dag (Floris 29-11-2026)
         vandaag = [g for g in gedaan if g["at"][:10] == today]
-        if len(vandaag) >= doel:
+        nodig = doel - len(vandaag)
+        if nodig <= 0:
             print(f"Dagdoel {doel} al gehaald vandaag ({len(vandaag)}). Niets doen."); return
+        # Tijd sinds de laatste post van vandaag.
         if vandaag:
             laatst = max(datetime.fromisoformat(g["at"]) for g in vandaag)
             mins = (now - laatst).total_seconds() / 60
-            if mins < MIN_GAP:
-                print(f"Vorige post {mins:.0f} min geleden (< {MIN_GAP}). Nog even wachten."); return
-        nodig = doel - len(vandaag)
-        slots_over = max(1, WINDOW_EIND_UUR - now.hour)  # resterende uurslots incl. nu
-        moet = slots_over <= nodig
-        if not moet and random.random() > nodig / slots_over:
-            print(f"Slot overslaan voor spreiding (uur {now.hour}, nodig {nodig}, slots {slots_over})."); return
-        item = next((q for q in feed if q["n"] not in done_ids), None)
-        if not item:
+        else:
+            mins = 10 ** 9
+        # GitHub start de cron maar 1 a 2x per dag i.p.v. elk uur. Daarom GEEN kansmodel meer:
+        # overdag 1 post per run (met MIN_GAP ertussen), en vanaf INHAAL_UUR het dagdoel desnoods
+        # in EEN run volmaken, zodat de tweede post niet wegvalt als er die dag weinig runs zijn.
+        inhaal = now.hour >= INHAAL_UUR
+        if mins < MIN_GAP and not inhaal:
+            print(f"Vorige post {mins:.0f} min geleden (< {MIN_GAP}), nog voor de inhaalfase. Wachten."); return
+        beschikbaar = [q for q in feed if q["n"] not in done_ids]
+        if not beschikbaar:
             print("Wachtrij leeg, niets meer te plaatsen."); return
+        teplaatsen = beschikbaar[: (nodig if inhaal else 1)]
 
-    media_id = bouw_en_publiceer(ig, token, item, dry)
-    if dry or media_id is None:
-        return
-    gedaan.append({"n": item["n"], "at": now.isoformat(timespec="seconds")})
-    gpad.write_text(json.dumps(gedaan, ensure_ascii=False, indent=0))
-    print("geplaatst.json bijgewerkt, nu", len(gedaan), "posts.")
+    for k, item in enumerate(teplaatsen):
+        if k:
+            time.sleep(8)  # lucht tussen twee uploads in dezelfde run
+        media_id = bouw_en_publiceer(ig, token, item, dry)
+        if dry or media_id is None:
+            continue
+        gedaan.append({"n": item["n"], "at": datetime.now(TZ).isoformat(timespec="seconds")})
+        done_ids.add(item["n"])
+        gpad.write_text(json.dumps(gedaan, ensure_ascii=False, indent=0))
+        print("geplaatst.json bijgewerkt, nu", len(gedaan), "posts.")
 
 if __name__ == "__main__":
     main()
