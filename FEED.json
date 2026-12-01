@@ -130,6 +130,36 @@
  },
  {
   "n": 12,
+  "date": "2026-12-01",
+  "type": "reel",
+  "topic": "voorna",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Watch it go from ordinary to on brand.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_voorna-bronze-maquette-licht.mp4"
+ },
+ {
+  "n": 13,
+  "date": "2026-12-09",
+  "type": "image",
+  "topic": "auto",
+  "vertical": "auto",
+  "cover_kleur": "wit",
+  "caption": "Dark, editorial templates, built in.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_01_held_auto.jpg"
+ },
+ {
+  "n": 14,
+  "date": "2027-04-02",
+  "type": "reel",
+  "topic": "wall",
+  "vertical": "vastgoed",
+  "cover_kleur": "navy",
+  "caption": "The listing that looks worth the asking price.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_05s_wall-made-for.mp4"
+ },
+ {
+  "n": 15,
   "date": "2026-11-30",
   "type": "carousel",
   "topic": "gids",
@@ -147,33 +177,395 @@
   ]
  },
  {
-  "n": 13,
-  "date": "2026-12-01",
+  "n": 16,
+  "date": "2026-12-04",
   "type": "reel",
-  "topic": "voorna",
+  "topic": "hook",
   "vertical": "merk",
   "cover_kleur": "wit",
-  "caption": "Same listing. One looks sold already.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_voorna-bronze-maquette-licht.mp4"
+  "caption": "Send something they are proud to forward.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-bezichtiging-creme.mp4"
  },
  {
-  "n": 14,
+  "n": 17,
+  "date": "2026-12-12",
+  "type": "image",
+  "topic": "navy-sfeer",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Give them a reason to say yes before you speak.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_zwevend_defender.jpg"
+ },
+ {
+  "n": 18,
   "date": "2026-12-02",
   "type": "reel",
   "topic": "flip",
   "vertical": "merk",
   "cover_kleur": "navy",
-  "caption": "From nothing to a brochure worth sending.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "caption": "One minute is all it takes to look this good.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
   "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_flip-bronze-maquette.mp4"
  },
  {
-  "n": 15,
+  "n": 19,
+  "date": "2027-01-05",
+  "type": "image",
+  "topic": "mode",
+  "vertical": "mode",
+  "cover_kleur": "wit",
+  "caption": "Drop it like the brands you admire.\n\nMake yours at brochurify.ai\n\n#fashionbrand #lookbook #fashionmarketing #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_02_open_boek_mode.jpg"
+ },
+ {
+  "n": 20,
+  "date": "2026-12-07",
+  "type": "reel",
+  "topic": "showcase",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Make it look like the real thing, because it is.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_15s_showcase-invoice-saas-licht.mp4"
+ },
+ {
+  "n": 21,
+  "date": "2027-01-08",
+  "type": "carousel",
+  "topic": "pijn",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Every detail, laid out to sell.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-pijn/01.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-pijn/02.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-pijn/03.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-pijn/04.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-pijn/05.jpg"
+  ]
+ },
+ {
+  "n": 22,
+  "date": "2026-12-05",
+  "type": "reel",
+  "topic": "reveal",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Watch a blank brief turn into a brochure.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_05s_reveal-bronze-maquette.mp4"
+ },
+ {
+  "n": 23,
+  "date": "2027-01-29",
+  "type": "image",
+  "topic": "vastgoed",
+  "vertical": "vastgoed",
+  "cover_kleur": "navy",
+  "caption": "Make the open house start before they arrive.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_01_drietal_vastgoed.jpg"
+ },
+ {
+  "n": 24,
+  "date": "2026-12-19",
+  "type": "reel",
+  "topic": "ui",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "The interface stays out of your way.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_11s_ui-editor-en-staand.mp4"
+ },
+ {
+  "n": 25,
+  "date": "2027-02-24",
+  "type": "image",
+  "topic": "digitaal",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "Turn the price list into a reason to buy.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_03_waaier_digitaal.jpg"
+ },
+ {
+  "n": 26,
+  "date": "2026-12-08",
+  "type": "reel",
+  "topic": "voorna",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Turn your raw details into something worth opening.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_voorna-invoice-saas-charcoal.mp4"
+ },
+ {
+  "n": 27,
+  "date": "2026-12-27",
+  "type": "carousel",
+  "topic": "defender",
+  "vertical": "auto",
+  "cover_kleur": "navy",
+  "caption": "Turn a walk around into a brochure they keep.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-defender-en/01.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-defender-en/02.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-defender-en/03.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-defender-en/04.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-defender-en/05.jpg"
+  ]
+ },
+ {
+  "n": 28,
+  "date": "2026-12-11",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "A brochure this clean looks like money well spent.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-export-creme.mp4"
+ },
+ {
+  "n": 29,
+  "date": "2027-02-18",
+  "type": "image",
+  "topic": "kunst",
+  "vertical": "kunst",
+  "cover_kleur": "navy",
+  "caption": "A catalogue your collectors will keep.\n\nMake yours at brochurify.ai\n\n#artgallery #artmarketing #artcollector #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_03_telefoon_kunst.jpg"
+ },
+ {
+  "n": 30,
+  "date": "2026-12-10",
+  "type": "reel",
+  "topic": "flip",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Watch plain turn premium.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_flip-defender-en.mp4"
+ },
+ {
+  "n": 31,
+  "date": "2027-04-27",
+  "type": "image",
+  "topic": "auto",
+  "vertical": "auto",
+  "cover_kleur": "wit",
+  "caption": "The listing that moves metal faster.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_16_telefoon_auto.jpg"
+ },
+ {
+  "n": 32,
+  "date": "2026-12-14",
+  "type": "reel",
+  "topic": "showcase",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "The brochure is the first handshake. Make it count.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_15s_showcase-villa-algarve-en-licht.mp4"
+ },
+ {
+  "n": 33,
+  "date": "2027-02-13",
+  "type": "carousel",
+  "topic": "invoice",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "Complex product, clear and sharp on one page.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-invoice-saas/01.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-invoice-saas/02.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-invoice-saas/03.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-invoice-saas/04.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-invoice-saas/05.jpg"
+  ]
+ },
+ {
+  "n": 34,
+  "date": "2026-12-13",
+  "type": "reel",
+  "topic": "reveal",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Rough notes in, polished brochure out.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_05s_reveal-defender-en.mp4"
+ },
+ {
+  "n": 35,
+  "date": "2026-12-21",
+  "type": "image",
+  "topic": "navy-sfeer",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "A blank page never sold anything.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_waaier.jpg"
+ },
+ {
+  "n": 36,
+  "date": "2026-12-25",
+  "type": "reel",
+  "topic": "ui",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Point, answer, done. That simple.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_16s_ui-flow-en-staand.mp4"
+ },
+ {
+  "n": 37,
+  "date": "2027-05-11",
+  "type": "image",
+  "topic": "mode",
+  "vertical": "mode",
+  "cover_kleur": "wit",
+  "caption": "A lookbook in sixty seconds.\n\nMake yours at brochurify.ai\n\n#fashionbrand #lookbook #fashionmarketing #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_23_waaier_mode.jpg"
+ },
+ {
+  "n": 38,
+  "date": "2026-12-22",
+  "type": "reel",
+  "topic": "voorna",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Same listing. One looks sold already.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_voorna-defender-en-navy.mp4"
+ },
+ {
+  "n": 39,
+  "date": "2027-06-09",
+  "type": "carousel",
+  "topic": "gids",
+  "topic_id": "NIEUW/J_fashion-lookbook",
+  "vertical": "mode",
+  "cover_kleur": "navy",
+  "caption": "Turn your collection into a lookbook they actually keep.\nLet the pieces lead, group it like a drop, share it before the launch.\nMake yours at brochurify.ai",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-j-fashion-lookbook/01.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-j-fashion-lookbook/02.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-j-fashion-lookbook/03.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-j-fashion-lookbook/04.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-j-fashion-lookbook/05.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-j-fashion-lookbook/06.png"
+  ]
+ },
+ {
+  "n": 40,
+  "date": "2026-12-17",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Stop losing buyers on the cover.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-final-creme.mp4"
+ },
+ {
+  "n": 41,
+  "date": "2027-02-04",
+  "type": "image",
+  "topic": "vastgoed",
+  "vertical": "vastgoed",
+  "cover_kleur": "navy",
+  "caption": "Turn a walk through into a brochure they keep.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_02_duo_vastgoed.jpg"
+ },
+ {
+  "n": 42,
+  "date": "2026-12-16",
+  "type": "reel",
+  "topic": "flip",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "From draft to done while the kettle boils.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_flip-invoice-saas.mp4"
+ },
+ {
+  "n": 43,
+  "date": "2027-03-18",
+  "type": "image",
+  "topic": "bedrijf",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "The sell sheet that earns a second look.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_04_drietal_bedrijf.jpg"
+ },
+ {
+  "n": 44,
+  "date": "2027-01-13",
+  "type": "reel",
+  "topic": "showcase",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "The best brochure feels effortless. This one is.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_15s_showcase-loft-london-creme.mp4"
+ },
+ {
+  "n": 45,
+  "date": "2027-01-02",
+  "type": "carousel",
+  "topic": "villa",
+  "vertical": "vastgoed",
+  "cover_kleur": "wit",
+  "caption": "The brochure buyers screenshot and send on.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-villa-algarve-en/01.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-villa-algarve-en/02.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-villa-algarve-en/03.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-villa-algarve-en/04.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-villa-algarve-en/05.jpg"
+  ]
+ },
+ {
+  "n": 46,
+  "date": "2027-01-07",
+  "type": "reel",
+  "topic": "reveal",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Same photos. Completely different impression.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_05s_reveal-invoice-saas.mp4"
+ },
+ {
+  "n": 47,
+  "date": "2027-03-03",
+  "type": "image",
+  "topic": "kunst",
+  "vertical": "kunst",
+  "cover_kleur": "navy",
+  "caption": "Let the work speak, beautifully framed.\n\nMake yours at brochurify.ai\n\n#artgallery #artmarketing #artcollector #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_06_cascade_kunst.jpg"
+ },
+ {
+  "n": 48,
+  "date": "2026-12-31",
+  "type": "reel",
+  "topic": "ui",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Watch the whole thing come together on screen.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_37s_ui-rondgang-en-staand.mp4"
+ },
+ {
+  "n": 49,
+  "date": "2027-05-08",
+  "type": "image",
+  "topic": "auto",
+  "vertical": "auto",
+  "cover_kleur": "wit",
+  "caption": "Price it like a premium. Present it like one.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_21_held_auto.jpg"
+ },
+ {
+  "n": 50,
+  "date": "2026-12-28",
+  "type": "reel",
+  "topic": "voorna",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Before and after, sixty seconds apart.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_voorna-loft-london-blauw.mp4"
+ },
+ {
+  "n": 51,
   "date": "2026-12-03",
   "type": "carousel",
   "topic": "steps",
   "vertical": "merk",
   "cover_kleur": "navy",
-  "caption": "From idea to brochure in sixty seconds. Here is how.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "caption": "Answer a few prompts. Get a finished brochure.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
   "images": [
    "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-g-how-it-works/01.png",
    "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-g-how-it-works/02.png",
@@ -184,27 +576,809 @@
   ]
  },
  {
-  "n": 16,
-  "date": "2026-12-04",
+  "n": 52,
+  "date": "2026-12-23",
   "type": "reel",
   "topic": "hook",
   "vertical": "merk",
   "cover_kleur": "wit",
-  "caption": "First impressions are a feeling, not a photo.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-bezichtiging-creme.mp4"
+  "caption": "Buyers lean in when the brochure looks the part.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-bezichtiging-licht.mp4"
  },
  {
-  "n": 17,
-  "date": "2026-12-05",
+  "n": 53,
+  "date": "2027-01-17",
+  "type": "image",
+  "topic": "navy-sfeer",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Cheap looking kills trust before the first word.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_boek_defender.jpg"
+ },
+ {
+  "n": 54,
+  "date": "2027-01-04",
+  "type": "reel",
+  "topic": "flip",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Same info, ten times the impact.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_flip-loft-london.mp4"
+ },
+ {
+  "n": 55,
+  "date": "2027-04-01",
+  "type": "image",
+  "topic": "vastgoed",
+  "vertical": "vastgoed",
+  "cover_kleur": "wit",
+  "caption": "The listing brochure that gets forwarded.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_05_duo_vastgoed.jpg"
+ },
+ {
+  "n": 56,
+  "date": "2027-01-16",
+  "type": "reel",
+  "topic": "hoe",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "A few questions is all it takes.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_30s_hoe-het-werkt-staand-licht.mp4"
+ },
+ {
+  "n": 57,
+  "date": "2027-01-11",
+  "type": "carousel",
+  "topic": "defender",
+  "vertical": "auto",
+  "cover_kleur": "wit",
+  "caption": "Make the buyer want it before they sit down.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-defender-en/01.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-defender-en/02.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-defender-en/03.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-defender-en/04.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-defender-en/05.jpg"
+  ]
+ },
+ {
+  "n": 58,
+  "date": "2026-12-20",
+  "type": "reel",
+  "topic": "showcase",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "A brochure worth opening twice.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_15s_showcase-bronze-maquette-blauw.mp4"
+ },
+ {
+  "n": 59,
+  "date": "2027-02-25",
+  "type": "image",
+  "topic": "machines",
+  "vertical": "business",
+  "cover_kleur": "navy",
+  "caption": "Pitch like a studio made your materials.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_04_stapel_machines.jpg"
+ },
+ {
+  "n": 60,
+  "date": "2027-01-19",
+  "type": "reel",
+  "topic": "ui",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "The whole tool fits in one short scroll.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_27s_ui-rondgang-zonderqr-en-staand.mp4"
+ },
+ {
+  "n": 61,
+  "date": "2027-05-06",
+  "type": "image",
+  "topic": "kunst",
+  "vertical": "kunst",
+  "cover_kleur": "wit",
+  "caption": "Present the collection like a show.\n\nMake yours at brochurify.ai\n\n#artgallery #artmarketing #artcollector #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_20_vouw_kunst.jpg"
+ },
+ {
+  "n": 62,
+  "date": "2027-01-03",
+  "type": "reel",
+  "topic": "voorna",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "The reveal never gets old.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_voorna-villa-algarve-en-charcoal.mp4"
+ },
+ {
+  "n": 63,
+  "date": "2027-01-20",
+  "type": "carousel",
+  "topic": "invoice",
+  "vertical": "business",
+  "cover_kleur": "navy",
+  "caption": "Make the one pager do the whole pitch.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-invoice-saas/01.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-invoice-saas/02.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-invoice-saas/03.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-invoice-saas/04.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-invoice-saas/05.jpg"
+  ]
+ },
+ {
+  "n": 64,
+  "date": "2026-12-29",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Looks like you hired a studio. You did not.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-export-licht.mp4"
+ },
+ {
+  "n": 65,
+  "date": "2027-03-06",
+  "type": "image",
+  "topic": "auto",
+  "vertical": "auto",
+  "cover_kleur": "navy",
+  "caption": "A car this good deserves better than a web ad.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_07_vouw_auto.jpg"
+ },
+ {
+  "n": 66,
+  "date": "2027-01-10",
+  "type": "reel",
+  "topic": "flip",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Press go, get a brochure that looks the part.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_flip-villa-algarve-en.mp4"
+ },
+ {
+  "n": 67,
+  "date": "2027-04-04",
+  "type": "image",
+  "topic": "bedrijf",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "Make them trust it before they read it.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_06_telefoon_bedrijf.jpg"
+ },
+ {
+  "n": 68,
+  "date": "2027-01-22",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "One place to make everything you send look better.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-02-licht.mp4"
+ },
+ {
+  "n": 69,
+  "date": "2027-04-07",
+  "type": "image",
+  "topic": "vastgoed",
+  "vertical": "vastgoed",
+  "cover_kleur": "wit",
+  "caption": "City listings that read like a magazine.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_07_stapel_vastgoed.jpg"
+ },
+ {
+  "n": 70,
+  "date": "2026-12-26",
+  "type": "reel",
+  "topic": "showcase",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Send the version that looks like it cost a fortune.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_15s_showcase-defender-en-charcoal.mp4"
+ },
+ {
+  "n": 71,
+  "date": "2027-02-10",
+  "type": "carousel",
+  "topic": "loft",
+  "vertical": "vastgoed",
+  "cover_kleur": "wit",
+  "caption": "Give buyers something worth opening.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-loft-london/01.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-loft-london/02.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-loft-london/03.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-loft-london/04.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-loft-london/05.jpg"
+  ]
+ },
+ {
+  "n": 72,
+  "date": "2027-01-25",
+  "type": "reel",
+  "topic": "ui",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Here is every step, nothing hidden.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_11s_ui-soorten-en-staand.mp4"
+ },
+ {
+  "n": 73,
+  "date": "2027-03-12",
+  "type": "image",
+  "topic": "kunst",
+  "vertical": "kunst",
+  "cover_kleur": "navy",
+  "caption": "A gallery feel, in sixty seconds.\n\nMake yours at brochurify.ai\n\n#artgallery #artmarketing #artcollector #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_09_open_boek_kunst.jpg"
+ },
+ {
+  "n": 74,
+  "date": "2027-01-09",
+  "type": "reel",
+  "topic": "hoe",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Four steps to a brochure that sells.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_30s_hoe-het-werkt-staand-navy.mp4"
+ },
+ {
+  "n": 75,
+  "date": "2027-03-14",
+  "type": "image",
+  "topic": "digitaal",
+  "vertical": "business",
+  "cover_kleur": "navy",
+  "caption": "Spec sheets that actually get read.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_10_waaier_digitaal.jpg"
+ },
+ {
+  "n": 76,
+  "date": "2027-01-27",
+  "type": "reel",
+  "topic": "vormen",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Answer once, export it every way.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_11s_vormen-invoice-saas-creme.mp4"
+ },
+ {
+  "n": 77,
+  "date": "2026-12-15",
+  "type": "carousel",
+  "topic": "voorna",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Blank page to finished pitch, in real time.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-b-sixty-seconds/01.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-b-sixty-seconds/02.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-b-sixty-seconds/03.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-b-sixty-seconds/04.png"
+  ]
+ },
+ {
+  "n": 78,
+  "date": "2027-01-06",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Looks expensive. Took sixty seconds.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-fotos-blauw.mp4"
+ },
+ {
+  "n": 79,
+  "date": "2027-05-14",
+  "type": "image",
+  "topic": "auto",
+  "vertical": "auto",
+  "cover_kleur": "wit",
+  "caption": "Every spec, laid out to close.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_24_drietal_auto.jpg"
+ },
+ {
+  "n": 80,
+  "date": "2027-02-02",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "No matter the industry, the brochure looks the part.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-03-creme.mp4"
+ },
+ {
+  "n": 81,
+  "date": "2027-04-15",
+  "type": "image",
+  "topic": "vastgoed",
+  "vertical": "vastgoed",
+  "cover_kleur": "wit",
+  "caption": "Price it high. Present it higher.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_13_waaier_vastgoed.jpg"
+ },
+ {
+  "n": 82,
+  "date": "2027-01-01",
+  "type": "reel",
+  "topic": "showcase",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Presentation sets the price in the buyer's mind.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_15s_showcase-bookshop-bath-navy.mp4"
+ },
+ {
+  "n": 83,
+  "date": "2027-06-10",
+  "type": "carousel",
+  "topic": "gids",
+  "topic_id": "NIEUW/K_business-onepager",
+  "vertical": "business",
+  "cover_kleur": "navy",
+  "caption": "Nobody reads your 30 slide deck. They read the first page.\nSo make the first page the whole pitch. One page, one promise, proof not adjectives.\nBuild your one pager at brochurify.ai",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-k-business-onepager/01.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-k-business-onepager/02.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-k-business-onepager/03.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-k-business-onepager/04.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-k-business-onepager/05.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-k-business-onepager/06.png"
+  ]
+ },
+ {
+  "n": 84,
+  "date": "2027-02-19",
+  "type": "reel",
+  "topic": "ui",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "This is Brochurify, start to finish.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_58s_ui-uitleg-en-staand.mp4"
+ },
+ {
+  "n": 85,
+  "date": "2027-02-28",
+  "type": "image",
+  "topic": "bedrijf",
+  "vertical": "business",
+  "cover_kleur": "navy",
+  "caption": "Numbers look better in a real brochure.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_05_raster_bedrijf.jpg"
+ },
+ {
+  "n": 86,
+  "date": "2027-01-15",
   "type": "reel",
   "topic": "reveal",
   "vertical": "merk",
   "cover_kleur": "navy",
-  "caption": "Press go, get a brochure that looks the part.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_05s_reveal-bronze-maquette.mp4"
+  "caption": "From nothing to a brochure worth sending.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_05s_reveal-loft-london.mp4"
  },
  {
-  "n": 18,
+  "n": 87,
+  "date": "2027-05-25",
+  "type": "image",
+  "topic": "kunst",
+  "vertical": "kunst",
+  "cover_kleur": "wit",
+  "caption": "Turn the collection into a keepsake.\n\nMake yours at brochurify.ai\n\n#artgallery #artmarketing #artcollector #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_35_duo_kunst.jpg"
+ },
+ {
+  "n": 88,
+  "date": "2027-03-02",
+  "type": "reel",
+  "topic": "vormen",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "One brief, every format you need.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_11s_vormen-bookshop-bath-licht.mp4"
+ },
+ {
+  "n": 89,
+  "date": "2027-02-07",
+  "type": "carousel",
+  "topic": "bookshop",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Looks premium. Priced at sixty seconds.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-bookshop-bath/01.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-bookshop-bath/02.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-bookshop-bath/03.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-bookshop-bath/04.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-bookshop-bath/05.jpg"
+  ]
+ },
+ {
+  "n": 90,
+  "date": "2027-01-12",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "The look sets the expectation. Set it high.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-auto-charcoal.mp4"
+ },
+ {
+  "n": 91,
+  "date": "2027-03-25",
+  "type": "image",
+  "topic": "auto",
+  "vertical": "auto",
+  "cover_kleur": "navy",
+  "caption": "Sell the car before the test drive.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_16_cascade_auto.jpg"
+ },
+ {
+  "n": 92,
+  "date": "2027-03-04",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "From listings to lookbooks, all in one place.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-08-creme.mp4"
+ },
+ {
+  "n": 93,
+  "date": "2027-04-10",
+  "type": "image",
+  "topic": "machines",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "Your business, presented like it means it.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_08_raster_machines.jpg"
+ },
+ {
+  "n": 94,
+  "date": "2027-01-28",
+  "type": "reel",
+  "topic": "steps",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "The whole flow, in one swipe.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_steps-bookshop-bath.mp4"
+ },
+ {
+  "n": 95,
+  "date": "2026-12-18",
+  "type": "carousel",
+  "topic": "villa",
+  "vertical": "vastgoed",
+  "cover_kleur": "navy",
+  "caption": "Make every listing feel like the hero listing.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-villa-algarve-en/01.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-villa-algarve-en/02.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-villa-algarve-en/03.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-villa-algarve-en/04.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-villa-algarve-en/05.jpg"
+  ]
+ },
+ {
+  "n": 96,
+  "date": "2027-02-27",
+  "type": "reel",
+  "topic": "ui",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "A tool so simple it needs no manual.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_49s_ui-uitleg-zonderqr-en-staand.mp4"
+ },
+ {
+  "n": 97,
+  "date": "2027-04-21",
+  "type": "image",
+  "topic": "vastgoed",
+  "vertical": "vastgoed",
+  "cover_kleur": "wit",
+  "caption": "The cover that gets the call back.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_14_drietal_vastgoed.jpg"
+ },
+ {
+  "n": 98,
+  "date": "2027-01-21",
+  "type": "reel",
+  "topic": "reveal",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "The after speaks for itself.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_05s_reveal-villa-algarve-en.mp4"
+ },
+ {
+  "n": 99,
+  "date": "2027-03-31",
+  "type": "image",
+  "topic": "kunst",
+  "vertical": "kunst",
+  "cover_kleur": "navy",
+  "caption": "The catalogue collectors do not throw away.\n\nMake yours at brochurify.ai\n\n#artgallery #artmarketing #artcollector #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_17_vouw_kunst.jpg"
+ },
+ {
+  "n": 100,
+  "date": "2027-01-30",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "The brochure is the product, until the product arrives.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-final-licht.mp4"
+ },
+ {
+  "n": 101,
+  "date": "2027-02-16",
+  "type": "carousel",
+  "topic": "vragen",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "You bring the details. It brings the design.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-vragen/01.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-vragen/02.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-vragen/03.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-vragen/04.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-vragen/05.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-vragen/06.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-vragen/07.jpg"
+  ]
+ },
+ {
+  "n": 102,
+  "date": "2027-02-12",
+  "type": "reel",
+  "topic": "vormen",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "One set of answers, a whole kit of formats.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_11s_vormen-villa-algarve-en-blauw.mp4"
+ },
+ {
+  "n": 103,
+  "date": "2027-03-09",
+  "type": "image",
+  "topic": "bedrijf",
+  "vertical": "business",
+  "cover_kleur": "navy",
+  "caption": "Look ready for the big client.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_08_held_bedrijf.jpg"
+ },
+ {
+  "n": 104,
+  "date": "2027-04-25",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "The brochure tool that does not care what you sell.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-07-licht.mp4"
+ },
+ {
+  "n": 105,
+  "date": "2027-05-21",
+  "type": "image",
+  "topic": "auto",
+  "vertical": "auto",
+  "cover_kleur": "wit",
+  "caption": "Make the forecourt look like the showroom.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_26_telefoon_auto.jpg"
+ },
+ {
+  "n": 106,
+  "date": "2027-02-03",
+  "type": "reel",
+  "topic": "steps",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "From idea to brochure in sixty seconds. Here is how.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_steps-bronze-maquette.mp4"
+ },
+ {
+  "n": 107,
+  "date": "2027-06-12",
+  "type": "carousel",
+  "topic": "gids",
+  "topic_id": "NIEUW/M_before-client-asks",
+  "vertical": "business",
+  "cover_kleur": "navy",
+  "caption": "Can you send something over? The answer should already be yes.\nThe fast reply wins. Have a brochure that looks agency made, ready before they ask.\nBe the one who is ready at brochurify.ai",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-m-before-client-asks/01.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-m-before-client-asks/02.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-m-before-client-asks/03.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-m-before-client-asks/04.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-m-before-client-asks/05.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-m-before-client-asks/06.png"
+  ]
+ },
+ {
+  "n": 108,
+  "date": "2027-03-10",
+  "type": "reel",
+  "topic": "ui",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "One screen, one brochure, no learning curve.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_43s_ui-uitleg45-en-staand.mp4"
+ },
+ {
+  "n": 109,
+  "date": "2027-04-30",
+  "type": "image",
+  "topic": "vastgoed",
+  "vertical": "vastgoed",
+  "cover_kleur": "wit",
+  "caption": "Make the listing look like the premium one.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_17_stapel_vastgoed.jpg"
+ },
+ {
+  "n": 110,
+  "date": "2027-01-18",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Nothing says serious like a brochure that looks it.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-auto-navy.mp4"
+ },
+ {
+  "n": 111,
+  "date": "2027-03-15",
+  "type": "image",
+  "topic": "machines",
+  "vertical": "business",
+  "cover_kleur": "navy",
+  "caption": "One brief, a sell sheet for every product line.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_11_drietal_machines.jpg"
+ },
+ {
+  "n": 112,
+  "date": "2027-05-01",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Different products, same premium finish.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-11-licht.mp4"
+ },
+ {
+  "n": 113,
+  "date": "2027-01-14",
+  "type": "carousel",
+  "topic": "loft",
+  "vertical": "vastgoed",
+  "cover_kleur": "navy",
+  "caption": "From viewing to offer, faster.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-loft-london/01.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-loft-london/02.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-loft-london/03.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-loft-london/04.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-loft-london/05.jpg"
+  ]
+ },
+ {
+  "n": 114,
+  "date": "2027-03-08",
+  "type": "reel",
+  "topic": "vormen",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Every format from one set of answers.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_11s_vormen-loft-london-navy.mp4"
+ },
+ {
+  "n": 115,
+  "date": "2027-05-30",
+  "type": "image",
+  "topic": "auto",
+  "vertical": "auto",
+  "cover_kleur": "wit",
+  "caption": "Not every brochure should be white.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_39_cascade_auto.jpg"
+ },
+ {
+  "n": 116,
+  "date": "2027-03-16",
+  "type": "reel",
+  "topic": "ui",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "From first click to finished brochure.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_33s_ui-uitleg45-zonderqr-en-staand.mp4"
+ },
+ {
+  "n": 117,
+  "date": "2027-03-20",
+  "type": "image",
+  "topic": "digitaal",
+  "vertical": "business",
+  "cover_kleur": "navy",
+  "caption": "One brochure, every channel.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_12_duo_digitaal.jpg"
+ },
+ {
+  "n": 118,
+  "date": "2027-02-09",
+  "type": "reel",
+  "topic": "steps",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Here is how it works.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_steps-defender-en.mp4"
+ },
+ {
+  "n": 119,
+  "date": "2027-02-21",
+  "type": "carousel",
+  "topic": "flow",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "You answer, we design.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-flow/01.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-flow/02.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-flow/03.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-flow/04.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-flow/05.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-flow/06.jpg"
+  ]
+ },
+ {
+  "n": 120,
+  "date": "2027-02-05",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "A sharp cover does half the selling for you.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-fotos-licht.mp4"
+ },
+ {
+  "n": 121,
+  "date": "2027-05-09",
+  "type": "image",
+  "topic": "vastgoed",
+  "vertical": "vastgoed",
+  "cover_kleur": "wit",
+  "caption": "A magazine spread for every address.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_22_open_boek_vastgoed.jpg"
+ },
+ {
+  "n": 122,
+  "date": "2027-02-08",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Agents, dealers, galleries, founders. All sorted.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-01-navy.mp4"
+ },
+ {
+  "n": 123,
+  "date": "2027-04-06",
+  "type": "image",
+  "topic": "auto",
+  "vertical": "auto",
+  "cover_kleur": "navy",
+  "caption": "From photos on the lot to a brochure that sells.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_18_held_auto.jpg"
+ },
+ {
+  "n": 124,
+  "date": "2027-03-21",
+  "type": "reel",
+  "topic": "ui",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Choose, answer, upload, share. That is the whole tool.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_ui-versies-villa-en-staand.mp4"
+ },
+ {
+  "n": 125,
   "date": "2026-12-06",
   "type": "carousel",
   "topic": "gids",
@@ -220,194 +1394,63 @@
   ]
  },
  {
-  "n": 19,
-  "date": "2026-12-07",
+  "n": 126,
+  "date": "2027-02-15",
   "type": "reel",
-  "topic": "showcase",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "A brochure that looks agency made.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_15s_showcase-invoice-saas-licht.mp4"
- },
- {
-  "n": 20,
-  "date": "2026-12-08",
-  "type": "reel",
-  "topic": "voorna",
+  "topic": "steps",
   "vertical": "merk",
   "cover_kleur": "navy",
-  "caption": "Before and after, sixty seconds apart.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_voorna-invoice-saas-charcoal.mp4"
+  "caption": "The fastest route from brief to brochure.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_steps-invoice-saas.mp4"
  },
  {
-  "n": 21,
-  "date": "2026-12-09",
+  "n": 127,
+  "date": "2027-04-12",
   "type": "image",
-  "topic": "auto",
-  "vertical": "auto",
+  "topic": "bedrijf",
+  "vertical": "business",
   "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_01_held_auto.jpg"
+  "caption": "Share it as a link, a PDF, or a QR.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_10_vouw_bedrijf.jpg"
  },
  {
-  "n": 22,
-  "date": "2026-12-10",
-  "type": "reel",
-  "topic": "flip",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Watch a blank brief turn into a brochure.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_flip-defender-en.mp4"
- },
- {
-  "n": 23,
-  "date": "2026-12-11",
+  "n": 128,
+  "date": "2027-03-07",
   "type": "reel",
   "topic": "hook",
   "vertical": "merk",
   "cover_kleur": "wit",
-  "caption": "Presentation sets the price in the buyer's mind.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-export-creme.mp4"
+  "caption": "Professional on the first glance, not the third.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-fotos-creme.mp4"
  },
  {
-  "n": 24,
-  "date": "2026-12-12",
+  "n": 129,
+  "date": "2027-05-16",
   "type": "image",
-  "topic": "navy-sfeer",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_zwevend_defender.jpg"
- },
- {
-  "n": 25,
-  "date": "2026-12-13",
-  "type": "reel",
-  "topic": "reveal",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "The reveal never gets old.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_05s_reveal-defender-en.mp4"
- },
- {
-  "n": 26,
-  "date": "2026-12-14",
-  "type": "reel",
-  "topic": "showcase",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Every detail, laid out to sell.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_15s_showcase-villa-algarve-en-licht.mp4"
- },
- {
-  "n": 27,
-  "date": "2026-12-15",
-  "type": "carousel",
-  "topic": "voorna",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "This took 60 seconds. No designer, no blank page.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-b-sixty-seconds/01.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-b-sixty-seconds/02.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-b-sixty-seconds/03.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-b-sixty-seconds/04.png"
-  ]
- },
- {
-  "n": 28,
-  "date": "2026-12-16",
-  "type": "reel",
-  "topic": "flip",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "From nothing to a brochure worth sending.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_flip-invoice-saas.mp4"
- },
- {
-  "n": 29,
-  "date": "2026-12-17",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Your listing deserves better than a PDF nobody opens.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-final-creme.mp4"
- },
- {
-  "n": 30,
-  "date": "2026-12-18",
-  "type": "carousel",
-  "topic": "villa",
+  "topic": "vastgoed",
   "vertical": "vastgoed",
-  "cover_kleur": "navy",
-  "caption": "Every listing deserves to look like this.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-villa-algarve-en/01.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-villa-algarve-en/02.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-villa-algarve-en/03.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-villa-algarve-en/04.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-villa-algarve-en/05.jpg"
-  ]
- },
- {
-  "n": 31,
-  "date": "2026-12-19",
-  "type": "reel",
-  "topic": "ui",
-  "vertical": "merk",
   "cover_kleur": "wit",
-  "caption": "This is Brochurify, start to finish.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_11s_ui-editor-en-staand.mp4"
+  "caption": "Your best photos, finally shown off properly.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_27_stapel_vastgoed.jpg"
  },
  {
-  "n": 32,
-  "date": "2026-12-20",
+  "n": 130,
+  "date": "2027-02-14",
   "type": "reel",
-  "topic": "showcase",
+  "topic": "beat",
   "vertical": "merk",
   "cover_kleur": "navy",
-  "caption": "A brochure that looks agency made.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_15s_showcase-bronze-maquette-blauw.mp4"
+  "caption": "Every vertical, one sixty second brochure.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-06-navy.mp4"
  },
  {
-  "n": 33,
-  "date": "2026-12-21",
-  "type": "image",
-  "topic": "navy-sfeer",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_waaier.jpg"
- },
- {
-  "n": 34,
-  "date": "2026-12-22",
-  "type": "reel",
-  "topic": "voorna",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Same listing. One looks sold already.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_voorna-defender-en-navy.mp4"
- },
- {
-  "n": 35,
-  "date": "2026-12-23",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "First impressions are a feeling, not a photo.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-bezichtiging-licht.mp4"
- },
- {
-  "n": 36,
+  "n": 131,
   "date": "2026-12-24",
   "type": "carousel",
   "topic": "pijn",
   "vertical": "merk",
   "cover_kleur": "navy",
-  "caption": "Stop losing buyers on the cover.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "caption": "Say less. Let the layout sell it.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
   "images": [
    "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-pijn/01.jpg",
    "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-pijn/02.jpg",
@@ -417,69 +1460,63 @@
   ]
  },
  {
-  "n": 37,
-  "date": "2026-12-25",
+  "n": 132,
+  "date": "2027-03-27",
   "type": "reel",
   "topic": "ui",
   "vertical": "merk",
   "cover_kleur": "wit",
-  "caption": "Choose, answer, upload, share. That is the whole tool.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_16s_ui-flow-en-staand.mp4"
+  "caption": "No menus to learn. Just answer and go.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_ui-versies-zaak-en-staand.mp4"
  },
  {
-  "n": 38,
-  "date": "2026-12-26",
+  "n": 133,
+  "date": "2027-03-22",
+  "type": "image",
+  "topic": "machines",
+  "vertical": "business",
+  "cover_kleur": "navy",
+  "caption": "Technical products, presented properly.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_14_stapel_machines.jpg"
+ },
+ {
+  "n": 134,
+  "date": "2027-02-22",
   "type": "reel",
-  "topic": "showcase",
+  "topic": "steps",
   "vertical": "merk",
   "cover_kleur": "navy",
-  "caption": "Every detail, laid out to sell.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_15s_showcase-defender-en-charcoal.mp4"
+  "caption": "Sixty seconds, start to share.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_steps-loft-london.mp4"
  },
  {
-  "n": 39,
-  "date": "2026-12-27",
-  "type": "carousel",
-  "topic": "defender",
-  "vertical": "auto",
+  "n": 135,
+  "date": "2027-03-26",
+  "type": "image",
+  "topic": "digitaal",
+  "vertical": "business",
   "cover_kleur": "navy",
-  "caption": "Not every brochure should be white.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-defender-en/01.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-defender-en/02.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-defender-en/03.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-defender-en/04.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-defender-en/05.jpg"
-  ]
+  "caption": "The proposal that looks like you mean business.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_13_telefoon_digitaal.jpg"
  },
  {
-  "n": 40,
-  "date": "2026-12-28",
-  "type": "reel",
-  "topic": "voorna",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Before and after, sixty seconds apart.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_voorna-loft-london-blauw.mp4"
- },
- {
-  "n": 41,
-  "date": "2026-12-29",
+  "n": 136,
+  "date": "2027-03-13",
   "type": "reel",
   "topic": "hook",
   "vertical": "merk",
   "cover_kleur": "wit",
-  "caption": "Presentation sets the price in the buyer's mind.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-export-licht.mp4"
+  "caption": "Nobody remembers an attachment. They remember a brochure.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-makelaar-licht.mp4"
  },
  {
-  "n": 42,
+  "n": 137,
   "date": "2026-12-30",
   "type": "carousel",
   "topic": "bookshop",
   "vertical": "merk",
   "cover_kleur": "navy",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "caption": "Your work is agency grade. Your brochure should be too.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
   "images": [
    "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-bookshop-bath/01.jpg",
    "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-bookshop-bath/02.jpg",
@@ -489,1671 +1526,57 @@
   ]
  },
  {
-  "n": 43,
-  "date": "2026-12-31",
-  "type": "reel",
-  "topic": "ui",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "This is Brochurify, start to finish.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_37s_ui-rondgang-en-staand.mp4"
- },
- {
-  "n": 44,
-  "date": "2027-01-01",
-  "type": "reel",
-  "topic": "showcase",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "A brochure that looks agency made.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_15s_showcase-bookshop-bath-navy.mp4"
- },
- {
-  "n": 45,
-  "date": "2027-01-02",
-  "type": "carousel",
-  "topic": "villa",
-  "vertical": "vastgoed",
-  "cover_kleur": "wit",
-  "caption": "Give buyers something worth opening.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-villa-algarve-en/01.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-villa-algarve-en/02.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-villa-algarve-en/03.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-villa-algarve-en/04.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-villa-algarve-en/05.jpg"
-  ]
- },
- {
-  "n": 46,
-  "date": "2027-01-03",
-  "type": "reel",
-  "topic": "voorna",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Same listing. One looks sold already.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_voorna-villa-algarve-en-charcoal.mp4"
- },
- {
-  "n": 47,
-  "date": "2027-01-04",
-  "type": "reel",
-  "topic": "flip",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Watch a blank brief turn into a brochure.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_flip-loft-london.mp4"
- },
- {
-  "n": 48,
-  "date": "2027-01-05",
-  "type": "image",
-  "topic": "mode",
-  "vertical": "mode",
-  "cover_kleur": "wit",
-  "caption": "A lookbook in sixty seconds.\n\nMake yours at brochurify.ai\n\n#fashionbrand #lookbook #fashionmarketing #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_02_open_boek_mode.jpg"
- },
- {
-  "n": 49,
-  "date": "2027-01-06",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Your listing deserves better than a PDF nobody opens.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-fotos-blauw.mp4"
- },
- {
-  "n": 50,
-  "date": "2027-01-07",
-  "type": "reel",
-  "topic": "reveal",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Press go, get a brochure that looks the part.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_05s_reveal-invoice-saas.mp4"
- },
- {
-  "n": 51,
-  "date": "2027-01-08",
-  "type": "carousel",
-  "topic": "pijn",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "The brochure is the first handshake.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-pijn/01.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-pijn/02.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-pijn/03.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-pijn/04.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-pijn/05.jpg"
-  ]
- },
- {
-  "n": 52,
-  "date": "2027-01-09",
-  "type": "reel",
-  "topic": "hoe",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Here is how it works.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_30s_hoe-het-werkt-staand-navy.mp4"
- },
- {
-  "n": 53,
-  "date": "2027-01-10",
-  "type": "reel",
-  "topic": "flip",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "From nothing to a brochure worth sending.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_flip-villa-algarve-en.mp4"
- },
- {
-  "n": 54,
-  "date": "2027-01-11",
-  "type": "carousel",
-  "topic": "defender",
-  "vertical": "auto",
-  "cover_kleur": "wit",
-  "caption": "Dark, editorial templates, built in.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-defender-en/01.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-defender-en/02.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-defender-en/03.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-defender-en/04.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-defender-en/05.jpg"
-  ]
- },
- {
-  "n": 55,
-  "date": "2027-01-12",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "First impressions are a feeling, not a photo.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-auto-charcoal.mp4"
- },
- {
-  "n": 56,
-  "date": "2027-01-13",
-  "type": "reel",
-  "topic": "showcase",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Every detail, laid out to sell.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_15s_showcase-loft-london-creme.mp4"
- },
- {
-  "n": 57,
-  "date": "2027-01-14",
-  "type": "carousel",
-  "topic": "loft",
-  "vertical": "vastgoed",
-  "cover_kleur": "navy",
-  "caption": "City listings that read like a magazine.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-loft-london/01.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-loft-london/02.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-loft-london/03.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-loft-london/04.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-loft-london/05.jpg"
-  ]
- },
- {
-  "n": 58,
-  "date": "2027-01-15",
-  "type": "reel",
-  "topic": "reveal",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "The reveal never gets old.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_05s_reveal-loft-london.mp4"
- },
- {
-  "n": 59,
-  "date": "2027-01-16",
-  "type": "reel",
-  "topic": "hoe",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Sixty seconds, start to share.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_30s_hoe-het-werkt-staand-licht.mp4"
- },
- {
-  "n": 60,
-  "date": "2027-01-17",
-  "type": "image",
-  "topic": "navy-sfeer",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_boek_defender.jpg"
- },
- {
-  "n": 61,
-  "date": "2027-01-18",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Presentation sets the price in the buyer's mind.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-auto-navy.mp4"
- },
- {
-  "n": 62,
-  "date": "2027-01-19",
-  "type": "reel",
-  "topic": "ui",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Choose, answer, upload, share. That is the whole tool.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_27s_ui-rondgang-zonderqr-en-staand.mp4"
- },
- {
-  "n": 63,
-  "date": "2027-01-20",
-  "type": "carousel",
-  "topic": "invoice",
-  "vertical": "business",
-  "cover_kleur": "navy",
-  "caption": "Your business, presented like it means it.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-invoice-saas/01.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-invoice-saas/02.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-invoice-saas/03.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-invoice-saas/04.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-showcase-invoice-saas/05.jpg"
-  ]
- },
- {
-  "n": 64,
-  "date": "2027-01-21",
-  "type": "reel",
-  "topic": "reveal",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Press go, get a brochure that looks the part.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_05s_reveal-villa-algarve-en.mp4"
- },
- {
-  "n": 65,
-  "date": "2027-01-22",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "One tool for every pitch you need to look sharp.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-02-licht.mp4"
- },
- {
-  "n": 66,
-  "date": "2027-01-23",
-  "type": "carousel",
-  "topic": "vragen",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "A few questions is all it takes.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-vragen/01.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-vragen/02.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-vragen/03.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-vragen/04.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-vragen/05.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-vragen/06.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-vragen/07.jpg"
-  ]
- },
- {
-  "n": 67,
-  "date": "2027-01-24",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Your listing deserves better than a PDF nobody opens.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-bezichtiging-navy.mp4"
- },
- {
-  "n": 68,
-  "date": "2027-01-25",
-  "type": "reel",
-  "topic": "ui",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "This is Brochurify, start to finish.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_11s_ui-soorten-en-staand.mp4"
- },
- {
-  "n": 69,
-  "date": "2027-01-26",
-  "type": "carousel",
-  "topic": "flow",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Choose, answer, upload, share.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-flow/01.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-flow/02.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-flow/03.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-flow/04.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-flow/05.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-flow/06.jpg"
-  ]
- },
- {
-  "n": 70,
-  "date": "2027-01-27",
-  "type": "reel",
-  "topic": "vormen",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Every format from one set of answers.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_11s_vormen-invoice-saas-creme.mp4"
- },
- {
-  "n": 71,
-  "date": "2027-01-28",
-  "type": "reel",
-  "topic": "steps",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Choose. Answer. Upload. Share.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_steps-bookshop-bath.mp4"
- },
- {
-  "n": 72,
-  "date": "2027-01-29",
-  "type": "image",
-  "topic": "vastgoed",
-  "vertical": "vastgoed",
-  "cover_kleur": "navy",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_01_drietal_vastgoed.jpg"
- },
- {
-  "n": 73,
-  "date": "2027-01-30",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "First impressions are a feeling, not a photo.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-final-licht.mp4"
- },
- {
-  "n": 74,
-  "date": "2027-01-31",
-  "type": "reel",
-  "topic": "ui",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Choose, answer, upload, share. That is the whole tool.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_ui-qr-huis-en-staand.mp4"
- },
- {
-  "n": 75,
-  "date": "2027-02-01",
-  "type": "carousel",
-  "topic": "pijn",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Three reasons your brochure gets ignored, and how to fix them.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-f-ignored/01.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-f-ignored/02.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-f-ignored/03.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-f-ignored/04.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-f-ignored/05.png"
-  ]
- },
- {
-  "n": 76,
-  "date": "2027-02-02",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Real estate, cars, art, fashion, business.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-03-creme.mp4"
- },
- {
-  "n": 77,
-  "date": "2027-02-03",
-  "type": "reel",
-  "topic": "steps",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Four steps to a brochure that sells.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_steps-bronze-maquette.mp4"
- },
- {
-  "n": 78,
-  "date": "2027-02-04",
-  "type": "image",
-  "topic": "vastgoed",
-  "vertical": "vastgoed",
-  "cover_kleur": "navy",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_02_duo_vastgoed.jpg"
- },
- {
-  "n": 79,
-  "date": "2027-02-05",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Presentation sets the price in the buyer's mind.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-fotos-licht.mp4"
- },
- {
-  "n": 80,
-  "date": "2027-02-06",
-  "type": "reel",
-  "topic": "ui",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "This is Brochurify, start to finish.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_ui-qr-zaak-en-staand.mp4"
- },
- {
-  "n": 81,
-  "date": "2027-02-07",
-  "type": "carousel",
-  "topic": "bookshop",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-bookshop-bath/01.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-bookshop-bath/02.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-bookshop-bath/03.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-bookshop-bath/04.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-bookshop-bath/05.jpg"
-  ]
- },
- {
-  "n": 82,
-  "date": "2027-02-08",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "One tool for every pitch you need to look sharp.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-01-navy.mp4"
- },
- {
-  "n": 83,
-  "date": "2027-02-09",
-  "type": "reel",
-  "topic": "steps",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Choose. Answer. Upload. Share.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_steps-defender-en.mp4"
- },
- {
-  "n": 84,
-  "date": "2027-02-10",
-  "type": "carousel",
-  "topic": "loft",
-  "vertical": "vastgoed",
-  "cover_kleur": "wit",
-  "caption": "Turn a walk through into a brochure they keep.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-loft-london/01.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-loft-london/02.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-loft-london/03.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-loft-london/04.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-loft-london/05.jpg"
-  ]
- },
- {
-  "n": 85,
-  "date": "2027-02-11",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Your listing deserves better than a PDF nobody opens.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-final-charcoal.mp4"
- },
- {
-  "n": 86,
-  "date": "2027-02-12",
-  "type": "reel",
-  "topic": "vormen",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Brochure, booklet, card, from one brief.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_11s_vormen-villa-algarve-en-blauw.mp4"
- },
- {
-  "n": 87,
-  "date": "2027-02-13",
-  "type": "carousel",
-  "topic": "invoice",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Numbers look better in a real brochure.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-invoice-saas/01.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-invoice-saas/02.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-invoice-saas/03.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-invoice-saas/04.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-showcase-invoice-saas/05.jpg"
-  ]
- },
- {
-  "n": 88,
-  "date": "2027-02-14",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Real estate, cars, art, fashion, business.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-06-navy.mp4"
- },
- {
-  "n": 89,
-  "date": "2027-02-15",
-  "type": "reel",
-  "topic": "steps",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Four steps to a brochure that sells.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_steps-invoice-saas.mp4"
- },
- {
-  "n": 90,
-  "date": "2027-02-16",
-  "type": "carousel",
-  "topic": "vragen",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "You answer, we design.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-vragen/01.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-vragen/02.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-vragen/03.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-vragen/04.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-vragen/05.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-vragen/06.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-vragen/07.jpg"
-  ]
- },
- {
-  "n": 91,
-  "date": "2027-02-17",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "First impressions are a feeling, not a photo.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-makelaar-charcoal.mp4"
- },
- {
-  "n": 92,
-  "date": "2027-02-18",
-  "type": "image",
-  "topic": "kunst",
-  "vertical": "kunst",
-  "cover_kleur": "navy",
-  "caption": "Let the work speak, beautifully framed.\n\nMake yours at brochurify.ai\n\n#artgallery #artmarketing #artcollector #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_03_telefoon_kunst.jpg"
- },
- {
-  "n": 93,
-  "date": "2027-02-19",
-  "type": "reel",
-  "topic": "ui",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Choose, answer, upload, share. That is the whole tool.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_58s_ui-uitleg-en-staand.mp4"
- },
- {
-  "n": 94,
+  "n": 138,
   "date": "2027-02-20",
   "type": "reel",
   "topic": "beat",
   "vertical": "merk",
   "cover_kleur": "navy",
-  "caption": "One tool for every pitch you need to look sharp.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "caption": "The one tool your whole pitch stack has been missing.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
   "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-05-blauw.mp4"
  },
  {
-  "n": 95,
-  "date": "2027-02-21",
-  "type": "carousel",
-  "topic": "flow",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "The whole flow, in one swipe.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-flow/01.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-flow/02.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-flow/03.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-flow/04.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-flow/05.jpg",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-licht-flow/06.jpg"
-  ]
- },
- {
-  "n": 96,
-  "date": "2027-02-22",
-  "type": "reel",
-  "topic": "steps",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Choose. Answer. Upload. Share.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_steps-loft-london.mp4"
- },
- {
-  "n": 97,
-  "date": "2027-02-23",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Presentation sets the price in the buyer's mind.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-export-navy.mp4"
- },
- {
-  "n": 98,
-  "date": "2027-02-24",
-  "type": "image",
-  "topic": "digitaal",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Share it as a link, a PDF, or a QR.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_03_waaier_digitaal.jpg"
- },
- {
-  "n": 99,
-  "date": "2027-02-25",
-  "type": "image",
-  "topic": "machines",
-  "vertical": "business",
-  "cover_kleur": "navy",
-  "caption": "Spec sheets that actually get read.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_04_stapel_machines.jpg"
- },
- {
-  "n": 100,
-  "date": "2027-02-26",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Real estate, cars, art, fashion, business.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-04-charcoal.mp4"
- },
- {
-  "n": 101,
-  "date": "2027-02-27",
-  "type": "reel",
-  "topic": "ui",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "This is Brochurify, start to finish.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_49s_ui-uitleg-zonderqr-en-staand.mp4"
- },
- {
-  "n": 102,
-  "date": "2027-02-28",
-  "type": "image",
-  "topic": "bedrijf",
-  "vertical": "business",
-  "cover_kleur": "navy",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_05_raster_bedrijf.jpg"
- },
- {
-  "n": 103,
-  "date": "2027-03-01",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Your listing deserves better than a PDF nobody opens.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-makelaar-blauw.mp4"
- },
- {
-  "n": 104,
-  "date": "2027-03-02",
-  "type": "reel",
-  "topic": "vormen",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Every format from one set of answers.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_11s_vormen-bookshop-bath-licht.mp4"
- },
- {
-  "n": 105,
-  "date": "2027-03-03",
-  "type": "image",
-  "topic": "kunst",
-  "vertical": "kunst",
-  "cover_kleur": "navy",
-  "caption": "A catalogue your collectors will keep.\n\nMake yours at brochurify.ai\n\n#artgallery #artmarketing #artcollector #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_06_cascade_kunst.jpg"
- },
- {
-  "n": 106,
-  "date": "2027-03-04",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "One tool for every pitch you need to look sharp.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-08-creme.mp4"
- },
- {
-  "n": 107,
-  "date": "2027-03-05",
-  "type": "reel",
-  "topic": "steps",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Four steps to a brochure that sells.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_steps-villa-algarve-en.mp4"
- },
- {
-  "n": 108,
-  "date": "2027-03-06",
-  "type": "image",
-  "topic": "auto",
-  "vertical": "auto",
-  "cover_kleur": "navy",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_07_vouw_auto.jpg"
- },
- {
-  "n": 109,
-  "date": "2027-03-07",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "First impressions are a feeling, not a photo.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-fotos-creme.mp4"
- },
- {
-  "n": 110,
-  "date": "2027-03-08",
-  "type": "reel",
-  "topic": "vormen",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Brochure, booklet, card, from one brief.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_11s_vormen-loft-london-navy.mp4"
- },
- {
-  "n": 111,
-  "date": "2027-03-09",
-  "type": "image",
-  "topic": "bedrijf",
-  "vertical": "business",
-  "cover_kleur": "navy",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_08_held_bedrijf.jpg"
- },
- {
-  "n": 112,
-  "date": "2027-03-10",
-  "type": "reel",
-  "topic": "ui",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Choose, answer, upload, share. That is the whole tool.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_43s_ui-uitleg45-en-staand.mp4"
- },
- {
-  "n": 113,
-  "date": "2027-03-11",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Real estate, cars, art, fashion, business.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-09-charcoal.mp4"
- },
- {
-  "n": 114,
-  "date": "2027-03-12",
-  "type": "image",
-  "topic": "kunst",
-  "vertical": "kunst",
-  "cover_kleur": "navy",
-  "caption": "Let the work speak, beautifully framed.\n\nMake yours at brochurify.ai\n\n#artgallery #artmarketing #artcollector #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_09_open_boek_kunst.jpg"
- },
- {
-  "n": 115,
-  "date": "2027-03-13",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Presentation sets the price in the buyer's mind.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-makelaar-licht.mp4"
- },
- {
-  "n": 116,
-  "date": "2027-03-14",
-  "type": "image",
-  "topic": "digitaal",
-  "vertical": "business",
-  "cover_kleur": "navy",
-  "caption": "One brochure, every channel.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_10_waaier_digitaal.jpg"
- },
- {
-  "n": 117,
-  "date": "2027-03-15",
-  "type": "image",
-  "topic": "machines",
-  "vertical": "business",
-  "cover_kleur": "navy",
-  "caption": "Technical products, presented properly.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_11_drietal_machines.jpg"
- },
- {
-  "n": 118,
-  "date": "2027-03-16",
-  "type": "reel",
-  "topic": "ui",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "This is Brochurify, start to finish.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_33s_ui-uitleg45-zonderqr-en-staand.mp4"
- },
- {
-  "n": 119,
-  "date": "2027-03-17",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "One tool for every pitch you need to look sharp.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-10-blauw.mp4"
- },
- {
-  "n": 120,
-  "date": "2027-03-18",
-  "type": "image",
-  "topic": "bedrijf",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_04_drietal_bedrijf.jpg"
- },
- {
-  "n": 121,
-  "date": "2027-03-19",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Your listing deserves better than a PDF nobody opens.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-middernacht-navy.mp4"
- },
- {
-  "n": 122,
-  "date": "2027-03-20",
-  "type": "image",
-  "topic": "digitaal",
-  "vertical": "business",
-  "cover_kleur": "navy",
-  "caption": "Share it as a link, a PDF, or a QR.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_12_duo_digitaal.jpg"
- },
- {
-  "n": 123,
-  "date": "2027-03-21",
-  "type": "reel",
-  "topic": "ui",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Choose, answer, upload, share. That is the whole tool.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_ui-versies-villa-en-staand.mp4"
- },
- {
-  "n": 124,
-  "date": "2027-03-22",
-  "type": "image",
-  "topic": "machines",
-  "vertical": "business",
-  "cover_kleur": "navy",
-  "caption": "Spec sheets that actually get read.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_14_stapel_machines.jpg"
- },
- {
-  "n": 125,
-  "date": "2027-03-23",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Real estate, cars, art, fashion, business.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-13-charcoal.mp4"
- },
- {
-  "n": 126,
-  "date": "2027-03-24",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "First impressions are a feeling, not a photo.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-middernacht-creme.mp4"
- },
- {
-  "n": 127,
-  "date": "2027-03-25",
-  "type": "image",
-  "topic": "auto",
-  "vertical": "auto",
-  "cover_kleur": "navy",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_16_cascade_auto.jpg"
- },
- {
-  "n": 128,
-  "date": "2027-03-26",
-  "type": "image",
-  "topic": "digitaal",
-  "vertical": "business",
-  "cover_kleur": "navy",
-  "caption": "One brochure, every channel.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_13_telefoon_digitaal.jpg"
- },
- {
-  "n": 129,
-  "date": "2027-03-27",
-  "type": "reel",
-  "topic": "ui",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "This is Brochurify, start to finish.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_ui-versies-zaak-en-staand.mp4"
- },
- {
-  "n": 130,
-  "date": "2027-03-28",
-  "type": "image",
-  "topic": "machines",
-  "vertical": "business",
-  "cover_kleur": "navy",
-  "caption": "Technical products, presented properly.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_15_raster_machines.jpg"
- },
- {
-  "n": 131,
-  "date": "2027-03-29",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Presentation sets the price in the buyer's mind.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-middernacht-licht.mp4"
- },
- {
-  "n": 132,
-  "date": "2027-03-30",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "One tool for every pitch you need to look sharp.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-14-blauw.mp4"
- },
- {
-  "n": 133,
-  "date": "2027-03-31",
-  "type": "image",
-  "topic": "kunst",
-  "vertical": "kunst",
-  "cover_kleur": "navy",
-  "caption": "A catalogue your collectors will keep.\n\nMake yours at brochurify.ai\n\n#artgallery #artmarketing #artcollector #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_17_vouw_kunst.jpg"
- },
- {
-  "n": 134,
-  "date": "2027-04-01",
-  "type": "image",
-  "topic": "vastgoed",
-  "vertical": "vastgoed",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_05_duo_vastgoed.jpg"
- },
- {
-  "n": 135,
-  "date": "2027-04-02",
-  "type": "reel",
-  "topic": "wall",
-  "vertical": "vastgoed",
-  "cover_kleur": "navy",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_05s_wall-made-for.mp4"
- },
- {
-  "n": 136,
-  "date": "2027-04-03",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Your listing deserves better than a PDF nobody opens.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-naast-charcoal.mp4"
- },
- {
-  "n": 137,
-  "date": "2027-04-04",
-  "type": "image",
-  "topic": "bedrijf",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_06_telefoon_bedrijf.jpg"
- },
- {
-  "n": 138,
-  "date": "2027-04-05",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Real estate, cars, art, fashion, business.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-15-navy.mp4"
- },
- {
   "n": 139,
-  "date": "2027-04-06",
-  "type": "image",
-  "topic": "auto",
-  "vertical": "auto",
-  "cover_kleur": "navy",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_18_held_auto.jpg"
- },
- {
-  "n": 140,
-  "date": "2027-04-07",
-  "type": "image",
-  "topic": "vastgoed",
-  "vertical": "vastgoed",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_07_stapel_vastgoed.jpg"
- },
- {
-  "n": 141,
-  "date": "2027-04-08",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "First impressions are a feeling, not a photo.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-pop-blauw.mp4"
- },
- {
-  "n": 142,
-  "date": "2027-04-09",
-  "type": "image",
-  "topic": "digitaal",
-  "vertical": "business",
-  "cover_kleur": "navy",
-  "caption": "Share it as a link, a PDF, or a QR.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_19_open_boek_digitaal.jpg"
- },
- {
-  "n": 143,
-  "date": "2027-04-10",
-  "type": "image",
-  "topic": "machines",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Spec sheets that actually get read.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_08_raster_machines.jpg"
- },
- {
-  "n": 144,
-  "date": "2027-04-11",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "One tool for every pitch you need to look sharp.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-18-charcoal.mp4"
- },
- {
-  "n": 145,
-  "date": "2027-04-12",
-  "type": "image",
-  "topic": "bedrijf",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_10_vouw_bedrijf.jpg"
- },
- {
-  "n": 146,
-  "date": "2027-04-13",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Presentation sets the price in the buyer's mind.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-naast-navy.mp4"
- },
- {
-  "n": 147,
-  "date": "2027-04-14",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Real estate, cars, art, fashion, business.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-19-blauw.mp4"
- },
- {
-  "n": 148,
-  "date": "2027-04-15",
-  "type": "image",
-  "topic": "vastgoed",
-  "vertical": "vastgoed",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_13_waaier_vastgoed.jpg"
- },
- {
-  "n": 149,
-  "date": "2027-04-16",
-  "type": "image",
-  "topic": "machines",
-  "vertical": "business",
-  "cover_kleur": "navy",
-  "caption": "Technical products, presented properly.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_20_waaier_machines.jpg"
- },
- {
-  "n": 150,
-  "date": "2027-04-17",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Your listing deserves better than a PDF nobody opens.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-wachten-charcoal.mp4"
- },
- {
-  "n": 151,
-  "date": "2027-04-18",
-  "type": "image",
-  "topic": "bedrijf",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_11_held_bedrijf.jpg"
- },
- {
-  "n": 152,
-  "date": "2027-04-19",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "One tool for every pitch you need to look sharp.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-20-navy.mp4"
- },
- {
-  "n": 153,
-  "date": "2027-04-20",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "First impressions are a feeling, not a photo.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-wachten-blauw.mp4"
- },
- {
-  "n": 154,
-  "date": "2027-04-21",
-  "type": "image",
-  "topic": "vastgoed",
-  "vertical": "vastgoed",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_14_drietal_vastgoed.jpg"
- },
- {
-  "n": 155,
-  "date": "2027-04-22",
-  "type": "image",
-  "topic": "machines",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Spec sheets that actually get read.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_09_cascade_machines.jpg"
- },
- {
-  "n": 156,
-  "date": "2027-04-23",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Presentation sets the price in the buyer's mind.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-word-charcoal.mp4"
- },
- {
-  "n": 157,
-  "date": "2027-04-24",
-  "type": "image",
-  "topic": "bedrijf",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_12_open_boek_bedrijf.jpg"
- },
- {
-  "n": 158,
-  "date": "2027-04-25",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Real estate, cars, art, fashion, business.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-07-licht.mp4"
- },
- {
-  "n": 159,
-  "date": "2027-04-26",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Your listing deserves better than a PDF nobody opens.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-pop-navy.mp4"
- },
- {
-  "n": 160,
-  "date": "2027-04-27",
-  "type": "image",
-  "topic": "auto",
-  "vertical": "auto",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_16_telefoon_auto.jpg"
- },
- {
-  "n": 161,
-  "date": "2027-04-28",
-  "type": "image",
-  "topic": "machines",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Technical products, presented properly.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_15_duo_machines.jpg"
- },
- {
-  "n": 162,
-  "date": "2027-04-29",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "First impressions are a feeling, not a photo.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-word-blauw.mp4"
- },
- {
-  "n": 163,
-  "date": "2027-04-30",
-  "type": "image",
-  "topic": "vastgoed",
-  "vertical": "vastgoed",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_17_stapel_vastgoed.jpg"
- },
- {
-  "n": 164,
-  "date": "2027-05-01",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "One tool for every pitch you need to look sharp.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-11-licht.mp4"
- },
- {
-  "n": 165,
-  "date": "2027-05-02",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Presentation sets the price in the buyer's mind.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-scrollen-navy.mp4"
- },
- {
-  "n": 166,
-  "date": "2027-05-03",
-  "type": "image",
-  "topic": "digitaal",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "One brochure, every channel.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_19_cascade_digitaal.jpg"
- },
- {
-  "n": 167,
-  "date": "2027-05-04",
-  "type": "image",
-  "topic": "machines",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Spec sheets that actually get read.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_18_raster_machines.jpg"
- },
- {
-  "n": 168,
-  "date": "2027-05-05",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "navy",
-  "caption": "Your listing deserves better than a PDF nobody opens.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-talen-navy.mp4"
- },
- {
-  "n": 169,
-  "date": "2027-05-06",
-  "type": "image",
-  "topic": "kunst",
-  "vertical": "kunst",
-  "cover_kleur": "wit",
-  "caption": "Let the work speak, beautifully framed.\n\nMake yours at brochurify.ai\n\n#artgallery #artmarketing #artcollector #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_20_vouw_kunst.jpg"
- },
- {
-  "n": 170,
-  "date": "2027-05-07",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Real estate, cars, art, fashion, business.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-12-creme.mp4"
- },
- {
-  "n": 171,
-  "date": "2027-05-08",
-  "type": "image",
-  "topic": "auto",
-  "vertical": "auto",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_21_held_auto.jpg"
- },
- {
-  "n": 172,
-  "date": "2027-05-09",
-  "type": "image",
-  "topic": "vastgoed",
-  "vertical": "vastgoed",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_22_open_boek_vastgoed.jpg"
- },
- {
-  "n": 173,
-  "date": "2027-05-10",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "First impressions are a feeling, not a photo.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-pop-licht.mp4"
- },
- {
-  "n": 174,
-  "date": "2027-05-11",
-  "type": "image",
-  "topic": "mode",
-  "vertical": "mode",
-  "cover_kleur": "wit",
-  "caption": "Drop it like the brands you admire.\n\nMake yours at brochurify.ai\n\n#fashionbrand #lookbook #fashionmarketing #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_23_waaier_mode.jpg"
- },
- {
-  "n": 175,
-  "date": "2027-05-12",
-  "type": "image",
-  "topic": "bedrijf",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_25_duo_bedrijf.jpg"
- },
- {
-  "n": 176,
-  "date": "2027-05-13",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "One tool for every pitch you need to look sharp.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-17-creme.mp4"
- },
- {
-  "n": 177,
-  "date": "2027-05-14",
-  "type": "image",
-  "topic": "auto",
-  "vertical": "auto",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_24_drietal_auto.jpg"
- },
- {
-  "n": 178,
-  "date": "2027-05-15",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Presentation sets the price in the buyer's mind.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-scrollen-licht.mp4"
- },
- {
-  "n": 179,
-  "date": "2027-05-16",
-  "type": "image",
-  "topic": "vastgoed",
-  "vertical": "vastgoed",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_27_stapel_vastgoed.jpg"
- },
- {
-  "n": 180,
-  "date": "2027-05-17",
-  "type": "image",
-  "topic": "machines",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Technical products, presented properly.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_29_cascade_machines.jpg"
- },
- {
-  "n": 181,
-  "date": "2027-05-18",
-  "type": "reel",
-  "topic": "beat",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Real estate, cars, art, fashion, business.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-16-licht.mp4"
- },
- {
-  "n": 182,
-  "date": "2027-05-19",
-  "type": "image",
-  "topic": "digitaal",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Share it as a link, a PDF, or a QR.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_30_vouw_digitaal.jpg"
- },
- {
-  "n": 183,
-  "date": "2027-05-20",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Your listing deserves better than a PDF nobody opens.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-naast-creme.mp4"
- },
- {
-  "n": 184,
-  "date": "2027-05-21",
-  "type": "image",
-  "topic": "auto",
-  "vertical": "auto",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_26_telefoon_auto.jpg"
- },
- {
-  "n": 185,
   "date": "2027-05-22",
   "type": "image",
   "topic": "vastgoed",
   "vertical": "vastgoed",
   "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "caption": "Give the property the presentation it earned.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
   "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_28_raster_vastgoed.jpg"
  },
  {
-  "n": 186,
-  "date": "2027-05-23",
+  "n": 140,
+  "date": "2027-01-31",
   "type": "reel",
-  "topic": "hook",
+  "topic": "ui",
   "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "First impressions are a feeling, not a photo.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-scrollen-creme.mp4"
+  "cover_kleur": "navy",
+  "caption": "See exactly what you get before you commit.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_ui-qr-huis-en-staand.mp4"
  },
  {
-  "n": 187,
-  "date": "2027-05-24",
-  "type": "image",
-  "topic": "machines",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Spec sheets that actually get read.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_34_drietal_machines.jpg"
- },
- {
-  "n": 188,
-  "date": "2027-05-25",
-  "type": "image",
-  "topic": "kunst",
-  "vertical": "kunst",
-  "cover_kleur": "wit",
-  "caption": "A catalogue your collectors will keep.\n\nMake yours at brochurify.ai\n\n#artgallery #artmarketing #artcollector #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_35_duo_kunst.jpg"
- },
- {
-  "n": 189,
-  "date": "2027-05-26",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Presentation sets the price in the buyer's mind.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-talen-licht.mp4"
- },
- {
-  "n": 190,
-  "date": "2027-05-27",
+  "n": 141,
+  "date": "2027-04-18",
   "type": "image",
   "topic": "bedrijf",
   "vertical": "business",
   "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_36_telefoon_bedrijf.jpg"
+  "caption": "Every service, laid out to win the yes.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_11_held_bedrijf.jpg"
  },
  {
-  "n": 191,
-  "date": "2027-05-28",
-  "type": "image",
-  "topic": "vastgoed",
-  "vertical": "vastgoed",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_31_held_vastgoed.jpg"
- },
- {
-  "n": 192,
-  "date": "2027-05-29",
+  "n": 142,
+  "date": "2027-03-24",
   "type": "reel",
   "topic": "hook",
   "vertical": "merk",
   "cover_kleur": "wit",
-  "caption": "Your listing deserves better than a PDF nobody opens.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-talen-creme.mp4"
+  "caption": "Make the ordinary listing look like the premium one.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-middernacht-creme.mp4"
  },
  {
-  "n": 193,
-  "date": "2027-05-30",
-  "type": "image",
-  "topic": "auto",
-  "vertical": "auto",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#cardealership #automotivemarketing #carsales #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_39_cascade_auto.jpg"
- },
- {
-  "n": 194,
-  "date": "2027-05-31",
-  "type": "image",
-  "topic": "machines",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Technical products, presented properly.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_40_vouw_machines.jpg"
- },
- {
-  "n": 195,
-  "date": "2027-06-01",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "First impressions are a feeling, not a photo.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-wachten-licht.mp4"
- },
- {
-  "n": 196,
-  "date": "2027-06-02",
-  "type": "image",
-  "topic": "bedrijf",
-  "vertical": "business",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_37_stapel_bedrijf.jpg"
- },
- {
-  "n": 197,
-  "date": "2027-06-03",
-  "type": "image",
-  "topic": "vastgoed",
-  "vertical": "vastgoed",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_32_open_boek_vastgoed.jpg"
- },
- {
-  "n": 198,
-  "date": "2027-06-04",
-  "type": "reel",
-  "topic": "hook",
-  "vertical": "merk",
-  "cover_kleur": "wit",
-  "caption": "Presentation sets the price in the buyer's mind.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
-  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-word-creme.mp4"
- },
- {
-  "n": 199,
-  "date": "2027-06-05",
-  "type": "image",
-  "topic": "vastgoed",
-  "vertical": "vastgoed",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_33_waaier_vastgoed.jpg"
- },
- {
-  "n": 200,
-  "date": "2027-06-06",
-  "type": "image",
-  "topic": "vastgoed",
-  "vertical": "vastgoed",
-  "cover_kleur": "wit",
-  "caption": "Make it look like it is worth it.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
-  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_38_raster_vastgoed.jpg"
- },
- {
-  "n": 201,
+  "n": 143,
   "date": "2027-06-07",
   "type": "carousel",
   "topic": "gids",
@@ -2172,7 +1595,258 @@
   ]
  },
  {
-  "n": 202,
+  "n": 144,
+  "date": "2027-03-05",
+  "type": "reel",
+  "topic": "steps",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "No design step. Just answers in, brochure out.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_10s_steps-villa-algarve-en.mp4"
+ },
+ {
+  "n": 145,
+  "date": "2027-05-28",
+  "type": "image",
+  "topic": "vastgoed",
+  "vertical": "vastgoed",
+  "cover_kleur": "wit",
+  "caption": "A listing that looks sold on page one.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_31_held_vastgoed.jpg"
+ },
+ {
+  "n": 146,
+  "date": "2027-05-07",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Homes, cars, collections, decks. Covered.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-12-creme.mp4"
+ },
+ {
+  "n": 147,
+  "date": "2027-03-28",
+  "type": "image",
+  "topic": "machines",
+  "vertical": "business",
+  "cover_kleur": "navy",
+  "caption": "A brochure your clients forward to the decision maker.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_15_raster_machines.jpg"
+ },
+ {
+  "n": 148,
+  "date": "2027-02-06",
+  "type": "reel",
+  "topic": "ui",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "This is the part where it does the work for you.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_ui-qr-zaak-en-staand.mp4"
+ },
+ {
+  "n": 149,
+  "date": "2027-01-23",
+  "type": "carousel",
+  "topic": "vragen",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Choose. Answer. Upload. Share.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-vragen/01.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-vragen/02.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-vragen/03.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-vragen/04.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-vragen/05.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-vragen/06.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-vragen/07.jpg"
+  ]
+ },
+ {
+  "n": 150,
+  "date": "2027-03-29",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Look like the brand you want to be.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-middernacht-licht.mp4"
+ },
+ {
+  "n": 151,
+  "date": "2027-04-09",
+  "type": "image",
+  "topic": "digitaal",
+  "vertical": "business",
+  "cover_kleur": "navy",
+  "caption": "The handout that outlasts the meeting.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_19_open_boek_digitaal.jpg"
+ },
+ {
+  "n": 152,
+  "date": "2027-02-26",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "One tool, every kind of sell.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-04-charcoal.mp4"
+ },
+ {
+  "n": 153,
+  "date": "2027-06-03",
+  "type": "image",
+  "topic": "vastgoed",
+  "vertical": "vastgoed",
+  "cover_kleur": "wit",
+  "caption": "Make buyers picture themselves inside.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_32_open_boek_vastgoed.jpg"
+ },
+ {
+  "n": 154,
+  "date": "2027-05-10",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Make worth it the first thing they feel.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-pop-licht.mp4"
+ },
+ {
+  "n": 155,
+  "date": "2027-01-26",
+  "type": "carousel",
+  "topic": "flow",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Choose, answer, upload, share.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-flow/01.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-flow/02.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-flow/03.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-flow/04.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-flow/05.jpg",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/en-navy-flow/06.jpg"
+  ]
+ },
+ {
+  "n": 156,
+  "date": "2027-03-11",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Five industries, one brochure maker.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-09-charcoal.mp4"
+ },
+ {
+  "n": 157,
+  "date": "2027-04-24",
+  "type": "image",
+  "topic": "bedrijf",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "Look like the bigger company you are becoming.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_12_open_boek_bedrijf.jpg"
+ },
+ {
+  "n": 158,
+  "date": "2027-05-15",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "The polish is the pitch.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-scrollen-licht.mp4"
+ },
+ {
+  "n": 159,
+  "date": "2027-06-05",
+  "type": "image",
+  "topic": "vastgoed",
+  "vertical": "vastgoed",
+  "cover_kleur": "wit",
+  "caption": "Every listing deserves to look like this.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_33_waaier_vastgoed.jpg"
+ },
+ {
+  "n": 160,
+  "date": "2027-03-17",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Pitch anything and make it look expensive.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-10-blauw.mp4"
+ },
+ {
+  "n": 161,
+  "date": "2027-02-01",
+  "type": "carousel",
+  "topic": "pijn",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "The difference between browsed and bought is presentation.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "images": [
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-f-ignored/01.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-f-ignored/02.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-f-ignored/03.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-f-ignored/04.png",
+   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-f-ignored/05.png"
+  ]
+ },
+ {
+  "n": 162,
+  "date": "2027-05-20",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Walk in with something that already looks sold.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-naast-creme.mp4"
+ },
+ {
+  "n": 163,
+  "date": "2027-04-16",
+  "type": "image",
+  "topic": "machines",
+  "vertical": "business",
+  "cover_kleur": "navy",
+  "caption": "Turn your services into something worth keeping.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/navy_20_waaier_machines.jpg"
+ },
+ {
+  "n": 164,
+  "date": "2027-03-23",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Whatever you sell, present it like it matters.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-13-charcoal.mp4"
+ },
+ {
+  "n": 165,
+  "date": "2027-05-03",
+  "type": "image",
+  "topic": "digitaal",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "Your catalogue, finally worth sending.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_19_cascade_digitaal.jpg"
+ },
+ {
+  "n": 166,
+  "date": "2027-05-23",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "The small stuff is what looks expensive.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-scrollen-creme.mp4"
+ },
+ {
+  "n": 167,
   "date": "2027-06-08",
   "type": "carousel",
   "topic": "gids",
@@ -2190,43 +1864,57 @@
   ]
  },
  {
-  "n": 203,
-  "date": "2027-06-09",
-  "type": "carousel",
-  "topic": "gids",
-  "topic_id": "NIEUW/J_fashion-lookbook",
-  "vertical": "mode",
+  "n": 168,
+  "date": "2027-03-30",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
   "cover_kleur": "navy",
-  "caption": "Turn your collection into a lookbook they actually keep.\nLet the pieces lead, group it like a drop, share it before the launch.\nMake yours at brochurify.ai",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-j-fashion-lookbook/01.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-j-fashion-lookbook/02.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-j-fashion-lookbook/03.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-j-fashion-lookbook/04.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-j-fashion-lookbook/05.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-j-fashion-lookbook/06.png"
-  ]
+  "caption": "Whatever is on the table, dress it to sell.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-14-blauw.mp4"
  },
  {
-  "n": 204,
-  "date": "2027-06-10",
-  "type": "carousel",
-  "topic": "gids",
-  "topic_id": "NIEUW/K_business-onepager",
+  "n": 169,
+  "date": "2027-06-06",
+  "type": "image",
+  "topic": "vastgoed",
+  "vertical": "vastgoed",
+  "cover_kleur": "wit",
+  "caption": "Listings that close look like this.\n\nMake yours at brochurify.ai\n\n#realestatemarketing #listingphotos #realtorlife #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_38_raster_vastgoed.jpg"
+ },
+ {
+  "n": 170,
+  "date": "2027-05-26",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Your listing deserves better than a PDF nobody opens.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-talen-licht.mp4"
+ },
+ {
+  "n": 171,
+  "date": "2027-05-12",
+  "type": "image",
+  "topic": "bedrijf",
   "vertical": "business",
-  "cover_kleur": "navy",
-  "caption": "Nobody reads your 30 slide deck. They read the first page.\nSo make the first page the whole pitch. One page, one promise, proof not adjectives.\nBuild your one pager at brochurify.ai",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-k-business-onepager/01.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-k-business-onepager/02.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-k-business-onepager/03.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-k-business-onepager/04.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-k-business-onepager/05.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-k-business-onepager/06.png"
-  ]
+  "cover_kleur": "wit",
+  "caption": "The proposal that looks worth the money.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_25_duo_bedrijf.jpg"
  },
  {
-  "n": 205,
+  "n": 172,
+  "date": "2027-04-05",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Real estate, cars, art, fashion, business. One tool.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-15-navy.mp4"
+ },
+ {
+  "n": 173,
   "date": "2027-06-11",
   "type": "carousel",
   "topic": "gids",
@@ -2245,25 +1933,57 @@
   ]
  },
  {
-  "n": 206,
-  "date": "2027-06-12",
-  "type": "carousel",
-  "topic": "gids",
-  "topic_id": "NIEUW/M_before-client-asks",
-  "vertical": "business",
-  "cover_kleur": "navy",
-  "caption": "Can you send something over? The answer should already be yes.\nThe fast reply wins. Have a brochure that looks agency made, ready before they ask.\nBe the one who is ready at brochurify.ai",
-  "images": [
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-m-before-client-asks/01.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-m-before-client-asks/02.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-m-before-client-asks/03.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-m-before-client-asks/04.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-m-before-client-asks/05.png",
-   "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-m-before-client-asks/06.png"
-  ]
+  "n": 174,
+  "date": "2027-05-29",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Beautiful sells faster than cheap.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-talen-creme.mp4"
  },
  {
-  "n": 207,
+  "n": 175,
+  "date": "2027-04-22",
+  "type": "image",
+  "topic": "machines",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "Make the pitch look as good as the product.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_09_cascade_machines.jpg"
+ },
+ {
+  "n": 176,
+  "date": "2027-04-11",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Sell a house, a car, or an idea. Same clean result.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-18-charcoal.mp4"
+ },
+ {
+  "n": 177,
+  "date": "2027-05-19",
+  "type": "image",
+  "topic": "digitaal",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "A brochure that does the follow up for you.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_30_vouw_digitaal.jpg"
+ },
+ {
+  "n": 178,
+  "date": "2027-06-01",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "A clean layout is a confident one.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-wachten-licht.mp4"
+ },
+ {
+  "n": 179,
   "date": "2027-06-13",
   "type": "carousel",
   "topic": "gids",
@@ -2281,7 +2001,77 @@
   ]
  },
  {
-  "n": 208,
+  "n": 180,
+  "date": "2027-04-14",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "One workflow for every thing you need to pitch.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-19-blauw.mp4"
+ },
+ {
+  "n": 181,
+  "date": "2027-05-27",
+  "type": "image",
+  "topic": "bedrijf",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "The quote they keep on the desk.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_36_telefoon_bedrijf.jpg"
+ },
+ {
+  "n": 182,
+  "date": "2027-06-04",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Make the first page carry the whole deal.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-word-creme.mp4"
+ },
+ {
+  "n": 183,
+  "date": "2027-04-28",
+  "type": "image",
+  "topic": "machines",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "Send the version that closes, not the one that bores.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_15_duo_machines.jpg"
+ },
+ {
+  "n": 184,
+  "date": "2027-04-19",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "The Swiss army knife for people who pitch.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-20-navy.mp4"
+ },
+ {
+  "n": 185,
+  "date": "2027-06-02",
+  "type": "image",
+  "topic": "bedrijf",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "A deck nobody skims past.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_37_stapel_bedrijf.jpg"
+ },
+ {
+  "n": 186,
+  "date": "2027-01-24",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "The cover decides whether page two happens.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-bezichtiging-navy.mp4"
+ },
+ {
+  "n": 187,
   "date": "2027-06-14",
   "type": "carousel",
   "topic": "gids",
@@ -2297,5 +2087,215 @@
    "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-o-what-you-get/05.png",
    "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/carrousels/nieuw-o-what-you-get/06.png"
   ]
+ },
+ {
+  "n": 188,
+  "date": "2027-05-13",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "Any product, presented properly.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-17-creme.mp4"
+ },
+ {
+  "n": 189,
+  "date": "2027-05-04",
+  "type": "image",
+  "topic": "machines",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "Make the small business look enterprise grade.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_18_raster_machines.jpg"
+ },
+ {
+  "n": 190,
+  "date": "2027-02-11",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Turn a quick send into a lasting impression.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-final-charcoal.mp4"
+ },
+ {
+  "n": 191,
+  "date": "2027-05-17",
+  "type": "image",
+  "topic": "machines",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "Make the quote feel like a premium offer.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_29_cascade_machines.jpg"
+ },
+ {
+  "n": 192,
+  "date": "2027-05-18",
+  "type": "reel",
+  "topic": "beat",
+  "vertical": "merk",
+  "cover_kleur": "wit",
+  "caption": "One tool for every pitch you need to look sharp.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_08s_beat-16-licht.mp4"
+ },
+ {
+  "n": 193,
+  "date": "2027-05-24",
+  "type": "image",
+  "topic": "machines",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "Present the machine like the investment it is.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_34_drietal_machines.jpg"
+ },
+ {
+  "n": 194,
+  "date": "2027-02-17",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "If it looks worth it, it sells like it.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-makelaar-charcoal.mp4"
+ },
+ {
+  "n": 195,
+  "date": "2027-05-31",
+  "type": "image",
+  "topic": "machines",
+  "vertical": "business",
+  "cover_kleur": "wit",
+  "caption": "From rough specs to a polished sell sheet.\n\nMake yours at brochurify.ai\n\n#smallbusiness #salestools #pitchdeck #brochurify",
+  "image_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/beelden/wit_40_vouw_machines.jpg"
+ },
+ {
+  "n": 196,
+  "date": "2027-02-23",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "First impressions are a feeling, not a photo.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-export-navy.mp4"
+ },
+ {
+  "n": 197,
+  "date": "2027-03-01",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "A brochure that looks agency made.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-makelaar-blauw.mp4"
+ },
+ {
+  "n": 198,
+  "date": "2027-03-19",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Impress them before the meeting even starts.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-middernacht-navy.mp4"
+ },
+ {
+  "n": 199,
+  "date": "2027-04-03",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "One beautiful page beats ten cluttered ones.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-naast-charcoal.mp4"
+ },
+ {
+  "n": 200,
+  "date": "2027-04-08",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "First glance, last impression. Nail it.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-pop-blauw.mp4"
+ },
+ {
+  "n": 201,
+  "date": "2027-04-13",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "A brochure that earns the open.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-naast-navy.mp4"
+ },
+ {
+  "n": 202,
+  "date": "2027-04-17",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Quality you can see before you read a word.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-wachten-charcoal.mp4"
+ },
+ {
+  "n": 203,
+  "date": "2027-04-20",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Design is the quiet part of the price tag.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-wachten-blauw.mp4"
+ },
+ {
+  "n": 204,
+  "date": "2027-04-23",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Make them want to keep it.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-word-charcoal.mp4"
+ },
+ {
+  "n": 205,
+  "date": "2027-04-26",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Presentation is the cheapest edge you are not using.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-pop-navy.mp4"
+ },
+ {
+  "n": 206,
+  "date": "2027-04-29",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "The pitch starts the second they open it.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-word-blauw.mp4"
+ },
+ {
+  "n": 207,
+  "date": "2027-05-02",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "People judge the product by the brochure. Every time.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-scrollen-navy.mp4"
+ },
+ {
+  "n": 208,
+  "date": "2027-05-05",
+  "type": "reel",
+  "topic": "hook",
+  "vertical": "merk",
+  "cover_kleur": "navy",
+  "caption": "Good enough gets ignored. Make it unforgettable.\n\nMake yours at brochurify.ai\n\n#brochuredesign #designtools #presentationsells #brochurify",
+  "video_url": "https://brochurify-media.ams3.cdn.digitaloceanspaces.com/social/feed/reels/9x16_12s_hook-talen-navy.mp4"
  }
 ]
