@@ -35,6 +35,7 @@ jobs:
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
           TIKTOK_SECRETS_PAT: ${{ secrets.TIKTOK_SECRETS_PAT }}
           DRY_RUN: ${{ (github.event.inputs.dry_run == 'true') && '1' || '' }}
+          TIKTOK_DRAFT: "1"  # conceptroute: reels als concept in de inbox; uit na app-audit
         run: python tiktok_publish.py
       - name: Commit state
         run: |
