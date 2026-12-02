@@ -18,7 +18,7 @@ import argparse, json, sys, urllib.parse, urllib.request, urllib.error
 
 AUTH = "https://www.tiktok.com/v2/auth/authorize/"
 TOKEN = "https://open.tiktokapis.com/v2/oauth/token/"
-SCOPES = "user.info.basic,video.publish,video.upload"
+SCOPES = "user.info.basic,video.upload"
 # Moet EXACT overeenkomen met de redirect-URI in je TikTok-app (Login Kit).
 REDIRECT = "https://brochurify.ai/tiktok/callback"
 
