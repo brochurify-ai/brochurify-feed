@@ -20,6 +20,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FEED = os.path.join(HERE, "FEED.json")
 STATE = os.path.join(HERE, "tiktok_geplaatst.json")
 DRY = os.environ.get("DRY_RUN") == "1"
+# Conceptroute: zet reels als concept in de TikTok-inbox (scope video.upload),
+# jij tikt ze in de app live. Zo kan het publiek vóór de app-audit. Na de audit
+# zet je TIKTOK_DRAFT uit -> Direct Post (video.publish), volautomatisch publiek.
+DRAFT = os.environ.get("TIKTOK_DRAFT") == "1"
 DAGDOEL = 2
 MIN_GAP_MIN = 150
 
@@ -112,50 +116,61 @@ def next_reel(feed, done_ns):
 
 
 def post_reel(token, reel):
-    # 1) creator info (verplicht voor Direct Post; bepaalt toegestane privacy)
-    st, raw = _req(f"{OPEN}/v2/post/publish/creator_query/", data={},
-                   headers={"Authorization": f"Bearer {token}"})
-    info = json.loads(raw or b"{}")
-    privs = (info.get("data") or {}).get("privacy_level_options") or []
-    privacy = "PUBLIC_TO_EVERYONE" if "PUBLIC_TO_EVERYONE" in privs else (
-        privs[0] if privs else "SELF_ONLY")
-    print(f"  privacy: {privacy} (toegestaan: {privs})")
-
-    # 2) video ophalen van Spaces
+    # video ophalen van Spaces
     vdata = urllib.request.urlopen(reel["video_url"], timeout=180).read()
     size = len(vdata)
     caption = (reel.get("caption") or "Made with brochurify.ai")[:2200]
 
-    # 3) init Direct Post (FILE_UPLOAD, 1 chunk want < 64MB)
-    init = {
-        "post_info": {"title": caption, "privacy_level": privacy,
-                      "disable_comment": False, "disable_duet": False, "disable_stitch": False},
-        "source_info": {"source": "FILE_UPLOAD", "video_size": size,
-                        "chunk_size": size, "total_chunk_count": 1},
-    }
+    if DRAFT:
+        # Conceptroute (video.upload): reel als CONCEPT naar de TikTok-inbox.
+        # De caption kan niet via de API mee bij een concept; we printen 'm zodat
+        # je 'm in de app kunt plakken als je op Posten tikt.
+        print(f"  caption (plak in de app): {caption}")
+        endpoint = f"{OPEN}/v2/post/publish/inbox/video/init/"
+        init = {"source_info": {"source": "FILE_UPLOAD", "video_size": size,
+                                "chunk_size": size, "total_chunk_count": 1}}
+    else:
+        # Direct Post (video.publish): plaatst meteen. Onbeschermde app = privé tot audit.
+        st, raw = _req(f"{OPEN}/v2/post/publish/creator_query/", data={},
+                       headers={"Authorization": f"Bearer {token}"})
+        info = json.loads(raw or b"{}")
+        privs = (info.get("data") or {}).get("privacy_level_options") or []
+        privacy = "PUBLIC_TO_EVERYONE" if "PUBLIC_TO_EVERYONE" in privs else (
+            privs[0] if privs else "SELF_ONLY")
+        print(f"  privacy: {privacy} (toegestaan: {privs})")
+        endpoint = f"{OPEN}/v2/post/publish/video/init/"
+        init = {
+            "post_info": {"title": caption, "privacy_level": privacy,
+                          "disable_comment": False, "disable_duet": False, "disable_stitch": False},
+            "source_info": {"source": "FILE_UPLOAD", "video_size": size,
+                            "chunk_size": size, "total_chunk_count": 1},
+        }
+
     if DRY:
-        print(f"  DRY_RUN: zou reel n={reel['n']} posten ({size} bytes, '{caption[:40]}...')")
+        modus = "concept" if DRAFT else "direct"
+        print(f"  DRY_RUN: zou reel n={reel['n']} als {modus} klaarzetten ({size} bytes, '{caption[:40]}...')")
         return "dry-run"
-    st, raw = _req(f"{OPEN}/v2/post/publish/video/init/", data=init,
-                   headers={"Authorization": f"Bearer {token}"})
+
+    st, raw = _req(endpoint, data=init, headers={"Authorization": f"Bearer {token}"})
     j = json.loads(raw or b"{}")
     if st != 200 or not (j.get("data") or {}).get("upload_url"):
         sys.exit(f"init faalde ({st}): {j}")
     upload_url = j["data"]["upload_url"]
     publish_id = j["data"]["publish_id"]
 
-    # 4) upload de bytes
+    # upload de bytes
     st, _ = _req(upload_url, data=vdata, method="PUT", headers={
         "Content-Type": "video/mp4",
         "Content-Range": f"bytes 0-{size-1}/{size}"})
     if st not in (200, 201, 206):
         sys.exit(f"upload faalde ({st})")
 
-    # 5) status 1x pollen (fire-and-record; TikTok verwerkt async)
+    # status 1x pollen (fire-and-record; TikTok verwerkt async)
     time.sleep(5)
     _req(f"{OPEN}/v2/post/publish/status/fetch/", data={"publish_id": publish_id},
          headers={"Authorization": f"Bearer {token}"})
-    print(f"  geplaatst: publish_id {publish_id}")
+    waar = "staat als CONCEPT in je TikTok-inbox (tik 'm live)" if DRAFT else "geplaatst"
+    print(f"  {waar}: publish_id {publish_id}")
     return publish_id
 
 
